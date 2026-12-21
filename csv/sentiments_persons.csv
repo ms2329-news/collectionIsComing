@@ -379,9 +379,9 @@ Con Edison,Con Edison,PER,0.32499999999999996,0.0,de,3
 Singh Sirsa,Singh Sirsa,PER,-0.10000000000000002,0.0,de,3
 Andrea Adams-Miller,Andrea Adams-Miller,PER,-0.2333333333333333,0.3333333333333333,de,3
 Dolly Partons,Dolly Partons,PER,0.0,0.0,de,3
-Hitze ernst,Hitze ernst,PER,-0.4333333333333333,0.0,de,3
-Tilly Smith,Tilly Smith,PER,0.2333333333333333,0.0,de,3
+Hitze ernst,Hitze ernst,PER,-0.43333333333333335,0.0,de,3
 Mikaela Shiffrin,Mikaela Shiffrin,PER,0.9,0.0,de,3
+Tilly Smith,Tilly Smith,PER,0.2333333333333333,0.0,de,3
 Gareth Carter,Gareth Carter,PER,0.2333333333333333,0.3333333333333333,de,3
 Avalanche-Verteidiger Cale Makar,Avalanche-Verteidiger Cale Makar,PER,-0.2333333333333333,0.0,de,3
 Warnstufe Rot,Warnstufe Rot,PER,0.0,0.0,de,3
@@ -519,13 +519,13 @@ Anil Ambani,Anil Ambani,PER,-0.05000000000000001,0.3333333333333333,de,3
 Lindsey Vonn,Lindsey Vonn,PER,0.0,0.0,de,3
 Xiu Xiu,Xiu Xiu,PER,0.0,0.0,de,3
 Ricardo Lara,Ricardo Lara,PER,0.0,0.0,de,3
-Sturmtief „Elli“,Sturmtief „Elli“,PER,0.16666666666666666,0.0,de,3
+Vorsicht + Streusalz,Vorsicht + Streusalz,PER,0.0,0.0,de,3
 Mario Cristobal,Mario Cristobal,PER,0.0,0.0,de,3
 Tropischer Sturm,Tropischer Sturm,PER,0.2333333333333333,0.0,de,3
 CDU-Chef Hagel,CDU-Chef Hagel,PER,0.2333333333333333,0.0,de,3
 Apple-Chef Tim Cook,Apple-Chef Tim Cook,PER,-0.43333333333333335,0.0,de,3
 Terai Nebel,Terai Nebel,PER,0.2333333333333333,0.0,de,3
-Vorsicht + Streusalz,Vorsicht + Streusalz,PER,0.0,0.0,de,3
+Sturmtief „Elli“,Sturmtief „Elli“,PER,0.16666666666666666,0.0,de,3
 Shelley Johannesen,Shelley Johannesen,PER,-0.3333333333333333,0.0,de,3
 Alex Pretti,Alex Pretti,PER,0.0,0.0,de,3
 Christi Himmelfahrt,Christi Himmelfahrt,PER,0.0,0.0,de,3
@@ -1578,27 +1578,27 @@ Pawo Choyning Dorji,Pawo Choyning Dorji,PER,0.5,0.0,de,2
 Chavas Camargo Tippett,Chavas Camargo Tippett,PER,0.0,0.0,de,2
 Temorris Campbell,Temorris Campbell,PER,0.35,0.0,de,2
 Francisco Chronicle,Francisco Chronicle,PER,-0.5,0.0,de,2
-Chris Pine,Chris Pine,PER,0.0,0.0,de,2
-Rajendra Dawadi,Rajendra Dawadi,PER,0.5,0.0,de,2
-Seán Doran,Seán Doran,PER,-0.7,0.0,de,2
-Andrew Wiggins,Andrew Wiggins,PER,0.0,0.0,de,2
-Justin Hundich,Justin Hundich,PER,0.0,0.0,de,2
-Morbus Crohn,Morbus Crohn,PER,0.0,0.0,de,2
-Jakob Mayr,Jakob Mayr,PER,0.0,0.0,de,2
+Barry Levinson,Barry Levinson,PER,0.0,0.0,de,2
 Stefan Rahmstorf,Stefan Rahmstorf,PER,0.0,0.0,de,2
+Chris Pine,Chris Pine,PER,0.0,0.0,de,2
+Seán Doran,Seán Doran,PER,-0.7,0.0,de,2
+Justin Hundich,Justin Hundich,PER,0.0,0.0,de,2
+Andrew Wiggins,Andrew Wiggins,PER,0.0,0.0,de,2
+Jakob Mayr,Jakob Mayr,PER,0.0,0.0,de,2
+Morbus Crohn,Morbus Crohn,PER,0.0,0.0,de,2
+Rajendra Dawadi,Rajendra Dawadi,PER,0.5,0.0,de,2
 Mamata Banerjee,Mamata Banerjee,PER,0.0,0.0,de,2
 Felix Banaszak,Felix Banaszak,PER,0.0,0.0,de,2
 Saurabh Sharma,Saurabh Sharma,PER,0.0,0.0,de,2
 Atmospheric River,Atmospheric River,PER,0.0,0.0,de,2
 Bulgariens kremlfreundlicher Ex-Präsident,Bulgariens kremlfreundlicher Ex-Präsident,PER,0.0,0.0,de,2
-Barry Levinson,Barry Levinson,PER,0.0,0.0,de,2
+Südkoreanischer Mann,Südkoreanischer Mann,PER,-1.0,0.0,de,1
 Nashvilles Suche,Nashvilles Suche,PER,0.85,0.0,de,1
 Abigail Hoyles,Abigail Hoyles,PER,0.7,0.0,de,1
-Südkoreanischer Mann,Südkoreanischer Mann,PER,-1.0,0.0,de,1
 Labour-Schatzmeister Tom Koutsantonis,Labour-Schatzmeister Tom Koutsantonis,PER,0.0,0.0,de,1
+Tom Koutsantonis,Tom Koutsantonis,PER,0.0,0.0,de,1
 Metalldiebe Bewässerungsanlage,Metalldiebe Bewässerungsanlage,PER,0.0,0.0,de,1
 Scott Muirhead,Scott Muirhead,PER,0.0,0.0,de,1
-Tom Koutsantonis,Tom Koutsantonis,PER,0.0,0.0,de,1
 Julia Apostolakos,Julia Apostolakos,PER,0.0,0.0,de,1
 Ciscos Sicherheitsoffensive,Ciscos Sicherheitsoffensive,PER,0.0,0.0,de,1
 Indiens Düngemittelsubventionsmodell,Indiens Düngemittelsubventionsmodell,PER,0.0,0.0,de,1
@@ -1643,8 +1643,8 @@ Donald Trumps UFC,Donald Trumps UFC,PER,-1.0,0.0,de,1
 Brandon Figueroa,Brandon Figueroa,PER,0.0,0.0,de,1
 Kasper Hjulmand,Kasper Hjulmand,PER,-0.7,0.0,de,1
 Vicki Davis,Vicki Davis,PER,0.7,0.0,de,1
-Michelle Leach,Michelle Leach,PER,0.0,0.0,de,1
 Antoine Fuqua,Antoine Fuqua,PER,0.7,0.0,de,1
+Michelle Leach,Michelle Leach,PER,0.0,0.0,de,1
 Bringt Athletics,Bringt Athletics,PER,0.0,0.0,de,1
 Meena Bazaar,Meena Bazaar,PER,0.0,0.0,de,1
 Gimdi Bensi,Gimdi Bensi,PER,0.0,0.0,de,1
@@ -1908,17 +1908,17 @@ Christopher Elliott,Christopher Elliott,PER,0.0,1.0,de,1
 Min-Liang Tan,Min-Liang Tan,PER,0.0,0.0,de,1
 Anya Shrubsole,Anya Shrubsole,PER,0.0,0.0,de,1
 Tropischer Sturm Cristina Grafiken,Tropischer Sturm Cristina Grafiken,PER,0.0,0.0,de,1
-Aunjanue Ellis-Taylor,Aunjanue Ellis-Taylor,PER,1.0,0.0,de,1
 Lauren Winfield-Hill,Lauren Winfield-Hill,PER,0.0,0.0,de,1
+Brad Pitt,Brad Pitt,PER,0.0,0.0,de,1
 Verde Montreal,Verde Montreal,PER,0.7,0.0,de,1
 Sariahh Snow,Sariahh Snow,PER,0.0,0.0,de,1
 Tammy Beaumont,Tammy Beaumont,PER,0.0,0.0,de,1
 Trumps Zustimmung,Trumps Zustimmung,PER,0.0,0.0,de,1
 Moar El Niño,Moar El Niño,PER,0.0,0.0,de,1
 Heather Knight,Heather Knight,PER,0.0,0.0,de,1
-Brad Pitt,Brad Pitt,PER,0.0,0.0,de,1
 Kevin Bacon,Kevin Bacon,PER,0.0,0.0,de,1
 Jason Patric,Jason Patric,PER,0.0,0.0,de,1
+Aunjanue Ellis-Taylor,Aunjanue Ellis-Taylor,PER,1.0,0.0,de,1
 Tuchels Engländer,Tuchels Engländer,PER,0.0,0.0,de,1
 Braylon Snow,Braylon Snow,PER,0.0,0.0,de,1
 Snows Kindern,Snows Kindern,PER,0.0,0.0,de,1
@@ -1933,8 +1933,8 @@ Trigun Stargaze,Trigun Stargaze,PER,0.35,0.5,de,1
 Tarryn Baird,Tarryn Baird,PER,1.0,0.0,de,1
 Christopher Trybus,Christopher Trybus,PER,1.0,0.0,de,1
 Werner Forster,Werner Forster,PER,0.0,0.0,de,1
-Zyklon Senyar,Zyklon Senyar,PER,0.0,0.0,de,1
 Andreas Mansberger,Andreas Mansberger,PER,0.7,0.0,de,1
+Zyklon Senyar,Zyklon Senyar,PER,0.0,0.0,de,1
 Shirley Weber,Shirley Weber,PER,0.35,0.5,de,1
 Max McCormick,Max McCormick,PER,0.0,0.0,de,1
 John Wick,John Wick,PER,0.0,0.0,de,1
@@ -3414,7 +3414,7 @@ Rod Stewarts,Rod Stewarts,PER,0.85,0.0,de,1
 Boys II Men,Boys II Men,PER,0.0,0.0,de,1
 hochaktivem Ätna,hochaktivem Ätna,PER,-1.0,0.0,de,1
 Laine Johnson,Laine Johnson,PER,0.0,0.0,de,1
-Michael Hartney,Michael Hartney,PER,0.85,0.0,de,1
+Bruni Family,Bruni Family,PER,0.85,0.0,de,1
 Summerland-Bürgermeister Doug Holmes,Summerland-Bürgermeister Doug Holmes,PER,-0.7,0.0,de,1
 Okanagan Similkameen,Okanagan Similkameen,PER,-0.7,0.0,de,1
 Kirk Gafill,Kirk Gafill,PER,0.0,0.0,de,1
@@ -3423,9 +3423,9 @@ Verbraucher machen Konzerne,Verbraucher machen Konzerne,PER,0.0,0.0,de,1
 L Max,L Max,PER,0.0,0.0,de,1
 Eric Kau,Eric Kau,PER,0.0,0.0,de,1
 Gauhiya Chawl,Gauhiya Chawl,PER,0.0,0.0,de,1
-mesoskalige Wirbel,mesoskalige Wirbel,PER,0.0,0.0,de,1
-Bruni Family,Bruni Family,PER,0.85,0.0,de,1
 proaktiver Hochwasserrisikomanagementstrategien,proaktiver Hochwasserrisikomanagementstrategien,PER,0.0,1.0,de,1
+mesoskalige Wirbel,mesoskalige Wirbel,PER,0.0,0.0,de,1
+Michael Hartney,Michael Hartney,PER,0.85,0.0,de,1
 Amazons RainPoint Garden Savings,Amazons RainPoint Garden Savings,PER,1.0,0.0,de,1
 Gilderoy Lockhart,Gilderoy Lockhart,PER,0.0,0.0,de,1
 Tropensturm Cristobal Tracker,Tropensturm Cristobal Tracker,PER,0.0,0.0,de,1
@@ -3577,8 +3577,8 @@ Jonathan Vigliotti,Jonathan Vigliotti,PER,0.0,0.0,de,1
 Seid gegrüßt,Seid gegrüßt,PER,0.0,0.0,de,1
 Maduros Festnahme,Maduros Festnahme,PER,0.7,0.0,de,1
 Nana Egya Kwamina XI,Nana Egya Kwamina XI,PER,-0.15000000000000002,0.0,de,1
-Hadeanischer Bridgmanit,Hadeanischer Bridgmanit,PER,0.0,0.0,de,1
 Hitze ausgelöstes,Hitze ausgelöstes,PER,0.0,0.0,de,1
+Hadeanischer Bridgmanit,Hadeanischer Bridgmanit,PER,0.0,0.0,de,1
 Peter Filzmaier,Peter Filzmaier,PER,0.0,0.0,de,1
 Claudia Gonzales,Claudia Gonzales,PER,-0.3333333333333333,0.0,de,1
 Carlos Giménez,Carlos Giménez,PER,-0.35,0.5,de,1
@@ -3972,9 +3972,9 @@ Küste Floridas,Küste Floridas,PER,0.7,0.0,de,1
 Ivan Prosvetov,Ivan Prosvetov,PER,0.0,0.0,de,1
 Bhujal Saptah-2026,Bhujal Saptah-2026,PER,0.0,0.0,de,1
 sDrive30i Roadster,sDrive30i Roadster,PER,0.7,0.0,de,1
+Running Backs,Running Backs,PER,0.0,0.0,de,1
 Paul Davies,Paul Davies,PER,-0.15000000000000002,0.0,de,1
 Whanganuis Paul,Whanganuis Paul,PER,1.0,0.0,de,1
-Running Backs,Running Backs,PER,0.0,0.0,de,1
 Dan Westervelt,Dan Westervelt,PER,0.0,0.0,de,1
 Paul Smith,Paul Smith,PER,0.0,0.0,de,1
 Toshiyuki Kozaka,Toshiyuki Kozaka,PER,-0.35,0.0,de,1
@@ -4357,7 +4357,7 @@ Link zu Sturmfotos,Link zu Sturmfotos,PER,-0.7,0.0,de,1
 Sean Goedeckes,Sean Goedeckes,PER,1.0,0.0,de,1
 Jimmy Miller,Jimmy Miller,PER,1.0,0.0,de,1
 Disneys Live-Action,Disneys Live-Action,PER,0.0,0.0,de,1
-Rolf Lohmann,Rolf Lohmann,PER,-0.7,0.0,de,1
+UMass-Trainer Joe Harasymiak,UMass-Trainer Joe Harasymiak,PER,0.0,0.0,de,1
 Susanne Jäger,Susanne Jäger,PER,0.0,0.0,de,1
 Dame Sue Blacks,Dame Sue Blacks,PER,0.0,0.0,de,1
 energieeffizienteren Häusern,energieeffizienteren Häusern,PER,0.0,0.0,de,1
@@ -4371,7 +4371,7 @@ Neel Parvat,Neel Parvat,PER,0.7,0.0,de,1
 Ayush Prasad,Ayush Prasad,PER,0.7,0.0,de,1
 Courtney Gartshore,Courtney Gartshore,PER,0.0,0.0,de,1
 Hast du Hitze,Hast du Hitze,PER,0.0,0.0,de,1
-UMass-Trainer Joe Harasymiak,UMass-Trainer Joe Harasymiak,PER,0.0,0.0,de,1
+Rolf Lohmann,Rolf Lohmann,PER,-0.7,0.0,de,1
 Elif Eralp,Elif Eralp,PER,0.0,0.0,de,1
 Wegners Rückzug,Wegners Rückzug,PER,0.0,0.0,de,1
 Carlos Casas,Carlos Casas,PER,0.0,0.0,de,1
@@ -5647,7 +5647,7 @@ Eli Lilly,Eli Lilly,PER,0.0,0.0,de,1
 Lenskarts Marktdebüt,Lenskarts Marktdebüt,PER,0.0,0.0,de,1
 Taylor Momsen,Taylor Momsen,PER,0.0,0.0,de,1
 Woodrow Wilson,Woodrow Wilson,PER,0.7,0.0,de,1
-Tesla Semi,Tesla Semi,PER,1.0,0.0,de,1
+Katha Pollitt,Katha Pollitt,PER,0.0,0.0,de,1
 Nichole Barton,Nichole Barton,PER,0.0,0.0,de,1
 Esther Okoronkwo,Esther Okoronkwo,PER,1.0,0.0,de,1
 Silas Holdeman,Silas Holdeman,PER,1.0,0.0,de,1
@@ -5659,7 +5659,7 @@ Aufziehender Sturm,Aufziehender Sturm,PER,-0.15000000000000002,0.0,de,1
 Buffetts Thanksgiving-Aktionärsbrief,Buffetts Thanksgiving-Aktionärsbrief,PER,0.0,0.0,de,1
 Sham Lal Sharma,Sham Lal Sharma,PER,0.7,0.0,de,1
 Met Miles Mips Helm,Met Miles Mips Helm,PER,0.0,0.0,de,1
-Katha Pollitt,Katha Pollitt,PER,0.0,0.0,de,1
+Tesla Semi,Tesla Semi,PER,1.0,0.0,de,1
 Leon Draisaitl,Leon Draisaitl,PER,-1.0,0.0,de,1
 Teherans Einwohner,Teherans Einwohner,PER,0.0,0.0,de,1
 Rupert Resources,Rupert Resources,PER,0.0,0.0,de,1
@@ -5707,8 +5707,8 @@ Vincent Landais,Vincent Landais,PER,0.0,0.0,de,1
 Toyota-Pilot Sebastien Ogier,Toyota-Pilot Sebastien Ogier,PER,0.0,0.0,de,1
 Supertaifun Fung-wong,Supertaifun Fung-wong,PER,0.0,0.0,de,1
 Andrew Millers,Andrew Millers,PER,0.7,0.0,de,1
-Freddie Mercury,Freddie Mercury,PER,0.0,0.0,de,1
 Reto Knutti,Reto Knutti,PER,0.0,0.0,de,1
+Freddie Mercury,Freddie Mercury,PER,0.0,0.0,de,1
 Lee Jung-eun,Lee Jung-eun,PER,0.0,0.0,de,1
 Kit Harrington,Kit Harrington,PER,0.0,0.0,de,1
 Alex de Minaur,Alex de Minaur,PER,0.0,0.0,de,1
@@ -5893,7 +5893,7 @@ Johors Wasserhähne,Johors Wasserhähne,PER,0.0,0.0,de,1
 Ayushi Sudan,Ayushi Sudan,PER,0.0,0.0,de,1
 Makybe Diva,Makybe Diva,PER,1.0,0.0,de,1
 Harry McGee,Harry McGee,PER,0.0,0.0,de,1
-Ottmar Edenhofer,Ottmar Edenhofer,PER,0.7,0.0,de,1
+Rohan Thompson,Rohan Thompson,PER,0.0,0.0,de,1
 Harvest Quest,Harvest Quest,PER,0.0,0.0,de,1
 Justin Sanchez,Justin Sanchez,PER,0.0,1.0,de,1
 Andrew Mountbatten Windsor,Andrew Mountbatten Windsor,PER,0.7,0.0,de,1
@@ -5920,8 +5920,8 @@ Delhi Pradesh,Delhi Pradesh,PER,0.0,0.0,de,1
 Elliot Ross,Elliot Ross,PER,0.0,0.0,de,1
 Durchzug von Melissa,Durchzug von Melissa,PER,0.0,0.0,de,1
 Dana Morris Dixon,Dana Morris Dixon,PER,0.0,0.0,de,1
-Rohan Thompson,Rohan Thompson,PER,0.0,0.0,de,1
-Medicago truncatula-Wurzel,Medicago truncatula-Wurzel,PER,0.0,0.0,de,1
+Ottmar Edenhofer,Ottmar Edenhofer,PER,0.7,0.0,de,1
+Prävalenz von Gewalt,Prävalenz von Gewalt,PER,0.0,0.0,de,1
 Jamaikas Ärzteverband,Jamaikas Ärzteverband,PER,0.0,0.0,de,1
 Naina Devi,Naina Devi,PER,0.7,0.0,de,1
 Hennadij Truchanow,Hennadij Truchanow,PER,0.0,0.0,de,1
@@ -5932,7 +5932,7 @@ Nada Tawfik,Nada Tawfik,PER,0.0,0.0,de,1
 Olivia Seaman,Olivia Seaman,PER,-1.0,0.0,de,1
 Jonas Piontek,Jonas Piontek,PER,0.0,0.0,de,1
 David Gordon Greens,David Gordon Greens,PER,-1.0,0.0,de,1
-Prävalenz von Gewalt,Prävalenz von Gewalt,PER,0.0,0.0,de,1
+Medicago truncatula-Wurzel,Medicago truncatula-Wurzel,PER,0.0,0.0,de,1
 Dave Ferguson,Dave Ferguson,PER,0.85,0.0,de,1
 Donald Trumps Amerika,Donald Trumps Amerika,PER,0.0,0.0,de,1
 Blacki Migliozzi,Blacki Migliozzi,PER,0.0,0.0,de,1
@@ -7308,8 +7308,8 @@ Camfils Leitfaden,Camfils Leitfaden,PER,0.7,0.0,de,1
 Aspen One,Aspen One,PER,0.0,1.0,de,1
 Cedric Bonnevie,Cedric Bonnevie,PER,0.0,0.0,de,1
 Tom Southerden,Tom Southerden,PER,0.85,0.0,de,1
-Daniel Puddicombe,Daniel Puddicombe,PER,0.0,0.0,de,1
 Jenn Nourse,Jenn Nourse,PER,0.0,0.0,de,1
+Daniel Puddicombe,Daniel Puddicombe,PER,0.0,0.0,de,1
 Sheikh Hasina,Sheikh Hasina,PER,-0.7,0.0,de,1
 Maud Bregeon,Maud Bregeon,PER,0.0,0.0,de,1
 Gilbert Brutus,Gilbert Brutus,PER,1.0,0.0,de,1

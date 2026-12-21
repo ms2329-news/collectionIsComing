@@ -433,9 +433,9 @@ World of Warcraft,World of Warcraft,ORG,0.2214285714285714,0.0,de,7
 Schnee!,Schnee!,ORG,0.14285714285714285,0.0,de,7
 AfD.,AfD.,ORG,0.15238095238095242,0.09523809523809523,de,7
 US-Golfküste,US-Golfküste,ORG,0.07857142857142856,0.0,de,7
-Xcel Energy,Xcel Energy,ORG,0.016666666666666663,0.07142857142857142,de,7
-NCS,NCS,ORG,0.0,0.0,de,7
 Bundestag,Bundestag,ORG,0.14285714285714285,0.0,de,7
+NCS,NCS,ORG,0.0,0.0,de,7
+Xcel Energy,Xcel Energy,ORG,0.016666666666666663,0.07142857142857142,de,7
 DGCA,DGCA,ORG,-0.14285714285714285,0.0,de,7
 US-Markt,US-Markt,ORG,0.34285714285714286,0.0,de,7
 indonesische Ministerium für öffentliche Arbeiten,indonesische Ministerium für öffentliche Arbeiten,ORG,0.05714285714285713,0.0,de,7
@@ -448,15 +448,15 @@ WWF,WWF,ORG,-0.16666666666666666,0.0,de,6
 National Disaster Management Agency,National Disaster Management Agency,ORG,0.0,0.0,de,6
 SAR,SAR,ORG,0.16666666666666666,0.0,de,6
 HBO,HBO,ORG,0.2333333333333333,0.0,de,6
-DALLAS,DALLAS,ORG,0.39999999999999997,0.0,de,6
 BLUETTI,BLUETTI,ORG,0.11666666666666665,0.0,de,6
+Neue Woche,Neue Woche,ORG,0.15,0.0,de,6
 Taifuns,Taifuns,ORG,-0.10833333333333334,0.08333333333333333,de,6
 UN-Bericht,UN-Bericht,ORG,-0.11666666666666665,0.0,de,6
 Minnesota,Minnesota,ORG,0.05000000000000001,0.0,de,6
 Vancouver Canucks,Vancouver Canucks,ORG,0.11666666666666665,0.0,de,6
 Delta Air Lines,Delta Air Lines,ORG,-0.10000000000000002,0.0,de,6
 NY,NY,ORG,0.05833333333333333,0.5833333333333334,de,6
-Neue Woche,Neue Woche,ORG,0.15,0.0,de,6
+DALLAS,DALLAS,ORG,0.39999999999999997,0.0,de,6
 WARNUNG,WARNUNG,ORG,0.0,0.0,de,6
 AMOC,AMOC,ORG,-0.16666666666666666,0.0,de,6
 US-Marine,US-Marine,ORG,0.0,0.0,de,6
@@ -508,8 +508,8 @@ PBS,PBS,ORG,-0.05000000000000001,0.0,de,6
 WM-Achtelfinale,WM-Achtelfinale,ORG,0.09999999999999998,0.08333333333333333,de,6
 NiHSA,NiHSA,ORG,-0.2333333333333333,0.0,de,6
 Bambu Lab,Bambu Lab,ORG,-0.2333333333333333,0.0,de,6
-NHS,NHS,ORG,-0.05000000000000001,0.0,de,6
-Zentrum der USA,Zentrum der USA,ORG,0.0,0.0,de,6
+Weiterlesen…,Weiterlesen…,ORG,0.0,0.0,de,6
+WeiterlesenKategorie,WeiterlesenKategorie,ORG,0.5416666666666666,0.0,de,6
 TV,TV,ORG,0.16666666666666666,0.0,de,6
 The Weather Network,The Weather Network,ORG,0.11666666666666665,0.0,de,6
 HSV,HSV,ORG,-0.16666666666666666,0.16666666666666666,de,6
@@ -517,22 +517,22 @@ United,United,ORG,0.09166666666666667,0.0,de,6
 Google,Google,ORG,0.2333333333333333,0.0,de,6
 Justizministerium,Justizministerium,ORG,-0.24722222222222223,0.0,de,6
 Wissenschaftlern,Wissenschaftlern,ORG,0.033333333333333326,0.25,de,6
-Weiterlesen…,Weiterlesen…,ORG,0.0,0.0,de,6
 AUSTIN,AUSTIN,ORG,0.19999999999999998,0.08333333333333333,de,6
+Zentrum der USA,Zentrum der USA,ORG,0.0,0.0,de,6
 New England Patriots,New England Patriots,ORG,0.5833333333333334,0.16666666666666666,de,6
-WeiterlesenKategorie,WeiterlesenKategorie,ORG,0.5416666666666666,0.0,de,6
+NHS,NHS,ORG,-0.05000000000000001,0.0,de,6
 Florida Panhandle,Florida Panhandle,ORG,0.0,0.0,de,6
 US-Tour,US-Tour,ORG,-0.7000000000000001,0.0,de,6
 NEWS,NEWS,ORG,-0.3499999999999999,0.0,de,6
 KI-Rechenzentren,KI-Rechenzentren,ORG,0.11666666666666665,0.16666666666666666,de,6
 WM-Auftakt,WM-Auftakt,ORG,0.0,0.0,de,6
 c…,c…,ORG,-0.06666666666666665,0.0,de,6
-Reality-TV-Star Spencer Pratt,Reality-TV-Star Spencer Pratt,ORG,0.13999999999999999,0.0,de,5
 ICH…,ICH…,ORG,0.0,0.0,de,5
+US-Militärs,US-Militärs,ORG,0.039999999999999994,0.1,de,5
 Neuseeland,Neuseeland,ORG,-0.2,0.0,de,5
 Hulu,Hulu,ORG,0.13999999999999999,0.0,de,5
 WINNIPEG,WINNIPEG,ORG,0.35,0.1,de,5
-US-Militärs,US-Militärs,ORG,0.039999999999999994,0.1,de,5
+Reality-TV-Star Spencer Pratt,Reality-TV-Star Spencer Pratt,ORG,0.13999999999999999,0.0,de,5
 WELLINGTON,WELLINGTON,ORG,0.21333333333333332,0.0,de,5
 FCT,FCT,ORG,-0.39999999999999997,0.1,de,5
 Blues,Blues,ORG,0.13999999999999999,0.0,de,5
@@ -836,12 +836,12 @@ US-Küstenwache,US-Küstenwache,ORG,0.0,0.0,de,4
 Ironman-EM,Ironman-EM,ORG,0.35,0.0,de,4
 MLive.com,MLive.com,ORG,0.175,0.0,de,4
 Utah Jazz,Utah Jazz,ORG,0.0,0.0,de,4
-BrightU,BrightU,ORG,0.425,0.0,de,4
 IIT Bombay,IIT Bombay,ORG,0.25,0.0,de,4
 Berghütte Rifugio Marco e Rosa,Berghütte Rifugio Marco e Rosa,ORG,-0.175,0.0,de,4
-IT-Sicherheit,IT-Sicherheit,ORG,0.35,0.0,de,4
 Ferrari,Ferrari,ORG,-0.925,0.0,de,4
+IT-Sicherheit,IT-Sicherheit,ORG,0.35,0.0,de,4
 San Diego,San Diego,ORG,-0.425,0.0,de,4
+BrightU,BrightU,ORG,0.425,0.0,de,4
 HONOLULU,HONOLULU,ORG,0.175,0.0,de,4
 Aktion,Aktion,ORG,0.175,0.0,de,4
 US-Krankenhäuser,US-Krankenhäuser,ORG,0.27499999999999997,0.0,de,4
@@ -853,14 +853,14 @@ Pullover,Pullover,ORG,0.15416666666666667,0.0,de,4
 Zentrums,Zentrums,ORG,0.13749999999999998,0.0,de,4
 TweakTown,TweakTown,ORG,0.0,0.0,de,4
 EU-Spitze,EU-Spitze,ORG,-0.35,0.0,de,4
-Forest Fire and Emergency Services,Forest Fire and Emergency Services,ORG,1.0,0.0,de,4
+AFFES,AFFES,ORG,1.0,0.0,de,4
 Federal Emergency Management Agency,Federal Emergency Management Agency,ORG,-0.037500000000000006,0.0,de,4
 "Open-Access-Prominente
 
 ","Open-Access-Prominente
 
 ",ORG,-0.2125,0.0,de,4
-AFFES,AFFES,ORG,1.0,0.0,de,4
+CBC News,CBC News,ORG,-0.175,0.0,de,4
 URP,URP,ORG,0.35,0.0,de,4
 BILD,BILD,ORG,0.0,0.0,de,4
 GWRS,GWRS,ORG,1.0,0.0,de,4
@@ -878,7 +878,7 @@ SEREMBAN,SEREMBAN,ORG,-0.25,0.0,de,4
 Los Angeles Rams,Los Angeles Rams,ORG,-0.35,0.0,de,4
 Carolina,Carolina,ORG,0.0,0.0,de,4
 PCMC,PCMC,ORG,0.175,0.0,de,4
-CBC News,CBC News,ORG,-0.175,0.0,de,4
+Forest Fire and Emergency Services,Forest Fire and Emergency Services,ORG,1.0,0.0,de,4
 National Highways Authority of India,National Highways Authority of India,ORG,0.0,0.0,de,4
 Biennale von Venedig,Biennale von Venedig,ORG,-0.175,0.0,de,4
 UNO,UNO,ORG,-0.39583333333333337,0.125,de,4
@@ -1200,7 +1200,6 @@ Rettungsdienste,Rettungsdienste,ORG,-0.3333333333333333,0.0,de,3
 Rote Kreuz,Rote Kreuz,ORG,-0.4666666666666666,0.0,de,3
 Winterwetters,Winterwetters,ORG,0.2333333333333333,0.0,de,3
 Palisades Fire,Palisades Fire,ORG,-0.4666666666666666,0.0,de,3
-NC,NC,ORG,0.2333333333333333,0.0,de,3
 Nature Communications,Nature Communications,ORG,0.3333333333333333,0.0,de,3
 EFEU,EFEU,ORG,0.2333333333333333,0.0,de,3
 KULTURRUNDSCHAU,KULTURRUNDSCHAU,ORG,0.2333333333333333,0.0,de,3
@@ -1210,12 +1209,13 @@ deutsche Verteidigungsministerium,deutsche Verteidigungsministerium,ORG,0.0,0.0,
 texanischen Demokraten,texanischen Demokraten,ORG,0.9,0.0,de,3
 NSF,NSF,ORG,-0.2333333333333333,0.0,de,3
 The Weather Channel,The Weather Channel,ORG,-0.3333333333333333,0.3333333333333333,de,3
-LLDS,LLDS,ORG,-0.2333333333333333,0.0,de,3
 TriplePundit,TriplePundit,ORG,0.5666666666666667,0.0,de,3
+LLDS,LLDS,ORG,-0.2333333333333333,0.0,de,3
 Disneys Blizzard Beach,Disneys Blizzard Beach,ORG,0.1111111111111111,0.0,de,3
 The Drop,The Drop,ORG,0.0,0.0,de,3
 NAN,NAN,ORG,0.0,0.0,de,3
 SNAP-Vorteile,SNAP-Vorteile,ORG,0.3333333333333333,0.0,de,3
+NC,NC,ORG,0.2333333333333333,0.0,de,3
 The Hollywood Gossip,The Hollywood Gossip,ORG,0.3333333333333333,0.0,de,3
 SASKATOON,SASKATOON,ORG,0.38888888888888884,0.0,de,3
 Pflanzenkrankheiten,Pflanzenkrankheiten,ORG,0.3333333333333333,0.0,de,3
@@ -1316,56 +1316,56 @@ Bayer Leverkusen,Bayer Leverkusen,ORG,0.0,0.0,de,3
 Avalanche Foundation,Avalanche Foundation,ORG,0.0,0.0,de,3
 Gewerkschaften,Gewerkschaften,ORG,-0.16111111111111112,0.0,de,3
 BL-Rohstoffen,BL-Rohstoffen,ORG,0.0,0.0,de,3
+AVAT,AVAT,ORG,-0.2333333333333333,0.0,de,3
+Celtic Challenge,Celtic Challenge,ORG,-0.2333333333333333,0.0,de,3
+Winter Storm,Winter Storm,ORG,0.0,0.0,de,3
 Miami Dolphins,Miami Dolphins,ORG,0.2833333333333333,0.0,de,3
+Marine Corps,Marine Corps,ORG,0.4666666666666666,0.0,de,3
+New Jersey Devils,New Jersey Devils,ORG,-0.10000000000000002,0.0,de,3
+NOTUS,NOTUS,ORG,0.6999999999999998,0.0,de,3
+WFH,WFH,ORG,-0.2833333333333333,0.0,de,3
+Georgia Bulldogs,Georgia Bulldogs,ORG,0.2333333333333333,0.0,de,3
+Alfa Romeo Giulia Quadrifoglio,Alfa Romeo Giulia Quadrifoglio,ORG,0.0,0.0,de,3
+Pentagon,Pentagon,ORG,-0.3333333333333333,0.0,de,3
+MeT,MeT,ORG,0.4666666666666666,0.0,de,3
+PAC,PAC,ORG,0.0,0.0,de,3
+Source Logistics,Source Logistics,ORG,0.4666666666666666,0.0,de,3
 "Open-Access-Prominente
 ","Open-Access-Prominente
 ",ORG,0.2333333333333333,0.0,de,3
-Ba…,Ba…,ORG,0.0,0.0,de,3
-Reserve Bank of India,Reserve Bank of India,ORG,0.0,0.0,de,3
-Winter Storm,Winter Storm,ORG,0.0,0.0,de,3
-Marine Corps,Marine Corps,ORG,0.4666666666666666,0.0,de,3
-New Jersey Devils,New Jersey Devils,ORG,-0.10000000000000002,0.0,de,3
-Porsche,Porsche,ORG,0.0,0.0,de,3
-WFH,WFH,ORG,-0.2833333333333333,0.0,de,3
-NOTUS,NOTUS,ORG,0.6999999999999998,0.0,de,3
-Pentagon,Pentagon,ORG,-0.3333333333333333,0.0,de,3
-Georgia Bulldogs,Georgia Bulldogs,ORG,0.2333333333333333,0.0,de,3
 US Forest Service,US Forest Service,ORG,0.3333333333333333,0.0,de,3
-Alfa Romeo Giulia Quadrifoglio,Alfa Romeo Giulia Quadrifoglio,ORG,0.0,0.0,de,3
-Utah Mammoth,Utah Mammoth,ORG,0.2333333333333333,0.0,de,3
-AVAT,AVAT,ORG,-0.2333333333333333,0.0,de,3
-PAC,PAC,ORG,0.0,0.0,de,3
-Celtic Challenge,Celtic Challenge,ORG,-0.2333333333333333,0.0,de,3
-GM,GM,ORG,0.6666666666666666,0.0,de,3
+Porsche,Porsche,ORG,0.0,0.0,de,3
+Reserve Bank of India,Reserve Bank of India,ORG,0.0,0.0,de,3
+Colorado Public Radio,Colorado Public Radio,ORG,0.0,0.0,de,3
+Ba…,Ba…,ORG,0.0,0.0,de,3
 KI,KI,ORG,0.0,0.0,de,3
+GM,GM,ORG,0.6666666666666666,0.0,de,3
 India Inc,India Inc,ORG,0.0,0.0,de,3
+ATLANTA,ATLANTA,ORG,-0.3333333333333333,0.0,de,3
 Bharatiya Janata Party,Bharatiya Janata Party,ORG,-0.05000000000000001,0.0,de,3
-MeT,MeT,ORG,0.4666666666666666,0.0,de,3
 Rock & Roll Hall of Fame,Rock & Roll Hall of Fame,ORG,0.3333333333333333,0.3333333333333333,de,3
 Starkes Erdbeben vor den Philippinen,Starkes Erdbeben vor den Philippinen,ORG,0.6999999999999998,0.0,de,3
-ATLANTA,ATLANTA,ORG,-0.3333333333333333,0.0,de,3
+NCDC,NCDC,ORG,0.2333333333333333,0.0,de,3
+Utah Mammoth,Utah Mammoth,ORG,0.2333333333333333,0.0,de,3
 Hause!,Hause!,ORG,0.0,0.0,de,3
 Team Canada,Team Canada,ORG,-0.3333333333333333,0.0,de,3
-Colorado Public Radio,Colorado Public Radio,ORG,0.0,0.0,de,3
-FC Goa,FC Goa,ORG,0.3666666666666667,0.0,de,3
-NCDC,NCDC,ORG,0.2333333333333333,0.0,de,3
-Sommerhitze,Sommerhitze,ORG,0.2333333333333333,0.0,de,3
 Foo Fighters,Foo Fighters,ORG,0.16666666666666666,0.16666666666666666,de,3
 Binance Charity,Binance Charity,ORG,-0.6666666666666666,0.0,de,3
 Fotowettbewerbs,Fotowettbewerbs,ORG,0.6999999999999998,0.0,de,3
-Source Logistics,Source Logistics,ORG,0.4666666666666666,0.0,de,3
-ALOR,ALOR,ORG,0.35,0.5,de,2
-Umweltbehörde,Umweltbehörde,ORG,0.0,0.5,de,2
-Union Pacific,Union Pacific,ORG,0.0,0.0,de,2
-Entlegener Vulkan,Entlegener Vulkan,ORG,0.0,0.0,de,2
-OtherSide Entertainment,OtherSide Entertainment,ORG,-0.6,0.0,de,2
-Clemson Tigers,Clemson Tigers,ORG,0.0,0.0,de,2
+FC Goa,FC Goa,ORG,0.3666666666666667,0.0,de,3
+Sommerhitze,Sommerhitze,ORG,0.2333333333333333,0.0,de,3
 BYU Cougars,BYU Cougars,ORG,0.0,0.0,de,2
 Clemson,Clemson,ORG,0.0,0.0,de,2
 TV-Dinner,TV-Dinner,ORG,0.0,0.0,de,2
-EPCOT,EPCOT,ORG,-0.5,0.0,de,2
+Entlegener Vulkan,Entlegener Vulkan,ORG,0.0,0.0,de,2
+den Grünen,den Grünen,ORG,0.0,0.5,de,2
+OtherSide Entertainment,OtherSide Entertainment,ORG,-0.6,0.0,de,2
+Clemson Tigers,Clemson Tigers,ORG,0.0,0.0,de,2
+Umweltbehörde,Umweltbehörde,ORG,0.0,0.5,de,2
+ALOR,ALOR,ORG,0.35,0.5,de,2
+Union Pacific,Union Pacific,ORG,0.0,0.0,de,2
 Presbyterianische Kirche,Presbyterianische Kirche,ORG,-0.35,0.0,de,2
-HGD,HGD,ORG,0.75,0.25,de,2
+National Insurance Crime Bureau,National Insurance Crime Bureau,ORG,0.07500000000000001,0.0,de,2
 Toyota Brasil,Toyota Brasil,ORG,-1.0,0.0,de,2
 NISCEMI,NISCEMI,ORG,-0.425,0.0,de,2
 Kommentar-URL,Kommentar-URL,ORG,0.0,0.0,de,2
@@ -1375,22 +1375,22 @@ Texas Rangers,Texas Rangers,ORG,-0.35,0.0,de,2
 Branc…,Branc…,ORG,-0.35,0.0,de,2
 Ex…,Ex…,ORG,-0.5,0.0,de,2
 Son Wave,Son Wave,ORG,0.0,0.0,de,2
+HGD,HGD,ORG,0.75,0.25,de,2
 PNW,PNW,ORG,0.0,0.0,de,2
-National Insurance Crime Bureau,National Insurance Crime Bureau,ORG,0.07500000000000001,0.0,de,2
 Palisades,Palisades,ORG,0.0,0.0,de,2
 Green IT,Green IT,ORG,0.35,0.0,de,2
 GAO,GAO,ORG,0.0,0.0,de,2
 The Athletic,The Athletic,ORG,-0.35,0.0,de,2
 Canadian Interagency Forest Fire Centre,Canadian Interagency Forest Fire Centre,ORG,0.07500000000000001,0.0,de,2
 Disneys Hollywood Studios,Disneys Hollywood Studios,ORG,-0.5,0.0,de,2
+EPCOT,EPCOT,ORG,-0.5,0.0,de,2
 TechCrunch,TechCrunch,ORG,0.0,0.0,de,2
 OAK,OAK,ORG,0.07500000000000001,0.0,de,2
 Leonardo,Leonardo,ORG,0.5,0.0,de,2
-den Grünen,den Grünen,ORG,0.0,0.5,de,2
-C&K Services Inc,C&K Services Inc,ORG,0.0,0.0,de,2
 Flanders Fire,Flanders Fire,ORG,0.0,0.0,de,2
+C&K Services Inc,C&K Services Inc,ORG,0.0,0.0,de,2
 Irish Rail,Irish Rail,ORG,-0.75,0.0,de,2
-Arbeitsteam,Arbeitsteam,ORG,0.0,0.0,de,2
+MIL,MIL,ORG,0.5,0.0,de,2
 LOL!,LOL!,ORG,0.0,0.0,de,2
 US-Zentralkommando,US-Zentralkommando,ORG,-0.5,0.0,de,2
 Gefahr für Demokratie,Gefahr für Demokratie,ORG,0.0,0.0,de,2
@@ -1399,25 +1399,24 @@ Sachsens Natur,Sachsens Natur,ORG,-0.7,0.0,de,2
 Bund für Klimaschutz - Merz,Bund für Klimaschutz - Merz,ORG,0.0,0.0,de,2
 Hearthstone,Hearthstone,ORG,0.0,0.0,de,2
 PA,PA,ORG,0.175,0.25,de,2
-Project Ascension,Project Ascension,ORG,-1.0,0.0,de,2
+Aldershot Town,Aldershot Town,ORG,0.0,0.0,de,2
 Anthropic-CEO,Anthropic-CEO,ORG,-0.35,0.0,de,2
-MIL,MIL,ORG,0.5,0.0,de,2
 DIY-Stützmauer,DIY-Stützmauer,ORG,0.425,0.0,de,2
+FALSCH!,FALSCH!,ORG,-0.5,0.0,de,2
 Sh…,Sh…,ORG,0.35,0.0,de,2
-UPSC Prelims,UPSC Prelims,ORG,0.5249999999999999,0.0,de,2
 Namaygoosisagagun First Nation,Namaygoosisagagun First Nation,ORG,-0.35,0.0,de,2
+Project Ascension,Project Ascension,ORG,-1.0,0.0,de,2
+UPSC Prelims,UPSC Prelims,ORG,0.5249999999999999,0.0,de,2
 Status Orange,Status Orange,ORG,0.35,0.0,de,2
 grünen Wassertanks,grünen Wassertanks,ORG,0.0,0.0,de,2
 Kailas FUGA,Kailas FUGA,ORG,0.5,0.0,de,2
-FALSCH!,FALSCH!,ORG,-0.5,0.0,de,2
 Jazz Chisholm Jr.,Jazz Chisholm Jr.,ORG,0.0,0.0,de,2
 CTO,CTO,ORG,-0.35,0.0,de,2
 National Parks and Wildlife Service,National Parks and Wildlife Service,ORG,0.35,0.0,de,2
-Aldershot Town,Aldershot Town,ORG,0.0,0.0,de,2
+Arbeitsteam,Arbeitsteam,ORG,0.0,0.0,de,2
 Canadian National Railway,Canadian National Railway,ORG,0.0,0.0,de,2
-Intercity Express,Intercity Express,ORG,0.0,0.0,de,2
-California American Water,California American Water,ORG,1.0,0.0,de,2
 ICE-Einrichtung,ICE-Einrichtung,ORG,1.0,0.0,de,2
+Ci…,Ci…,ORG,0.0,0.0,de,2
 we…,we…,ORG,0.0,0.0,de,2
 PAITAN,PAITAN,ORG,0.0,0.0,de,2
 LSI,LSI,ORG,0.0,0.0,de,2
@@ -1427,9 +1426,9 @@ Somerset Levels,Somerset Levels,ORG,-0.25,0.25,de,2
 Teams bergen Leichen,Teams bergen Leichen,ORG,0.0,0.0,de,2
 geschafftCNN,geschafftCNN,ORG,-0.5,0.0,de,2
 Fe…,Fe…,ORG,0.0,0.0,de,2
-Ci…,Ci…,ORG,0.0,0.0,de,2
-NYC Emergency Management,NYC Emergency Management,ORG,-0.35,0.0,de,2
+California American Water,California American Water,ORG,1.0,0.0,de,2
 J…,J…,ORG,-0.07500000000000001,0.0,de,2
+Intercity Express,Intercity Express,ORG,0.0,0.0,de,2
 CT,CT,ORG,0.0,0.0,de,2
 Wochenstart +++ Fußgängerin,Wochenstart +++ Fußgängerin,ORG,-1.0,0.0,de,2
 indonesische Armee,indonesische Armee,ORG,0.0,0.0,de,2
@@ -1439,6 +1438,7 @@ Knights,Knights,ORG,0.5,0.0,de,2
 MC,MC,ORG,0.425,0.0,de,2
 Municipal Corporation,Municipal Corporation,ORG,0.15000000000000002,0.0,de,2
 Tokio,Tokio,ORG,0.0,0.0,de,2
+NYC Emergency Management,NYC Emergency Management,ORG,-0.35,0.0,de,2
 Maklern,Maklern,ORG,1.0,0.0,de,2
 Paris +++,Paris +++,ORG,0.7,0.0,de,2
 Marvel Rivals,Marvel Rivals,ORG,0.0,0.0,de,2
@@ -1623,8 +1623,8 @@ Hitzewelle,Hitzewelle,ORG,-0.16666666666666666,0.0,de,2
 Russland,Russland,ORG,0.0,0.0,de,2
 Beta Film,Beta Film,ORG,0.0,0.0,de,2
 University Avenue,University Avenue,ORG,0.0,0.0,de,2
-Bürgergeld Flop,Bürgergeld Flop,ORG,1.0,0.0,de,2
 Zentrum für Katastrophenhilfe,Zentrum für Katastrophenhilfe,ORG,0.35,0.0,de,2
+Bürgergeld Flop,Bürgergeld Flop,ORG,1.0,0.0,de,2
 Rente top,Rente top,ORG,1.0,0.0,de,2
 WoW-Privatserver Project Ascension,WoW-Privatserver Project Ascension,ORG,0.0,0.0,de,2
 Detroit News,Detroit News,ORG,0.0,0.0,de,2
@@ -1660,22 +1660,22 @@ Virginia Tech,Virginia Tech,ORG,0.0,0.0,de,2
 Knoxville,Knoxville,ORG,0.35,0.0,de,2
 The Texas Tribune,The Texas Tribune,ORG,-0.7749999999999999,0.0,de,2
 Nationalbank,Nationalbank,ORG,0.15000000000000002,0.0,de,2
-NBA-Spieler,NBA-Spieler,ORG,-0.35,0.0,de,2
 AllEars TV,AllEars TV,ORG,0.0,0.0,de,2
 Pixel Watch,Pixel Watch,ORG,-0.35,0.0,de,2
-Liquid Swords,Liquid Swords,ORG,0.0,0.0,de,2
 Curaçao,Curaçao,ORG,0.5,0.0,de,2
+Liquid Swords,Liquid Swords,ORG,0.0,0.0,de,2
+NBA-Spieler,NBA-Spieler,ORG,-0.35,0.0,de,2
 Wa…,Wa…,ORG,0.0,0.0,de,2
 TECNO,TECNO,ORG,0.0,0.0,de,2
 Qore Performance,Qore Performance,ORG,0.0,0.0,de,2
 China News,China News,ORG,-0.7749999999999999,0.0,de,2
 US-Bevölkerung,US-Bevölkerung,ORG,-0.425,0.0,de,2
-OnlyFans-Star Sophie Rain,OnlyFans-Star Sophie Rain,ORG,0.0,0.0,de,2
+Regalen,Regalen,ORG,-0.5,0.0,de,2
 SAN DIEGO,SAN DIEGO,ORG,0.0,0.0,de,2
+OnlyFans-Star Sophie Rain,OnlyFans-Star Sophie Rain,ORG,0.0,0.0,de,2
 The,The,ORG,0.0,0.0,de,2
 Sunset World Group,Sunset World Group,ORG,0.7,0.0,de,2
-HOA-Vorstand,HOA-Vorstand,ORG,0.0,0.0,de,2
-Regalen,Regalen,ORG,-0.5,0.0,de,2
+UPMRC,UPMRC,ORG,0.0,0.0,de,2
 KOIN,KOIN,ORG,0.0,0.0,de,2
 NFL New York Jets,NFL New York Jets,ORG,0.0,0.0,de,2
 CBC Radio,CBC Radio,ORG,0.5,0.0,de,2
@@ -1705,8 +1705,8 @@ MV Hondius,MV Hondius,ORG,0.35,0.0,de,2
 Evening News,Evening News,ORG,0.0,0.0,de,2
 Yahoo Sports,Yahoo Sports,ORG,0.5,0.0,de,2
 Deep Avalanche,Deep Avalanche,ORG,1.0,0.0,de,2
-UPMRC,UPMRC,ORG,0.0,0.0,de,2
 TRACE,TRACE,ORG,-0.5166666666666666,0.0,de,2
+HOA-Vorstand,HOA-Vorstand,ORG,0.0,0.0,de,2
 The Knoll,The Knoll,ORG,0.0,0.0,de,2
 Legion of Merit,Legion of Merit,ORG,0.5,0.0,de,2
 Cavaliers,Cavaliers,ORG,-0.5,0.0,de,2
@@ -1719,7 +1719,7 @@ North Meadows High School,North Meadows High School,ORG,-0.7,0.0,de,2
 DHS-Sekretärin,DHS-Sekretärin,ORG,-0.35,0.0,de,2
 Hurricane Outlook,Hurricane Outlook,ORG,1.0,0.0,de,2
 K.I.,K.I.,ORG,0.0,0.0,de,2
-Dsquared2,Dsquared2,ORG,0.0,0.0,de,2
+ESDM,ESDM,ORG,0.0,0.0,de,2
 National Grid,National Grid,ORG,-0.5,0.0,de,2
 Colts,Colts,ORG,-0.5,0.0,de,2
 "Brooklyn Paper
@@ -1736,13 +1736,13 @@ DMV,DMV,ORG,0.0,0.0,de,2
 IFSCA,IFSCA,ORG,-0.5,0.0,de,2
 Snap,Snap,ORG,0.35,0.0,de,2
 Future City Competition,Future City Competition,ORG,0.0,0.0,de,2
-ESDM,ESDM,ORG,0.0,0.0,de,2
+Philips,Philips,ORG,0.0,0.0,de,2
 Gwalia Lightning,Gwalia Lightning,ORG,0.0,0.0,de,2
 Welsh Celtic Challenge,Welsh Celtic Challenge,ORG,0.35,0.0,de,2
 TACACS+,TACACS+,ORG,0.0,0.0,de,2
-Philips,Philips,ORG,0.0,0.0,de,2
 FormationQ,FormationQ,ORG,0.7,0.0,de,2
 liberalen,liberalen,ORG,0.35,0.25,de,2
+Dsquared2,Dsquared2,ORG,0.0,0.0,de,2
 Wear OS-Uhren,Wear OS-Uhren,ORG,0.35,0.0,de,2
 Salisbury-Ocean City,Salisbury-Ocean City,ORG,0.5,0.0,de,2
 New Orleans PD,New Orleans PD,ORG,0.0,0.0,de,2
@@ -2091,10 +2091,10 @@ Lundquist Institute,Lundquist Institute,ORG,0.0,0.0,de,2
 University of Southampton,University of Southampton,ORG,-0.5,0.0,de,2
 Air & Electric,Air & Electric,ORG,-0.5,0.0,de,2
 Hidromotic CHI Smart,Hidromotic CHI Smart,ORG,0.7,0.0,de,2
-Cardinal Plumbing Heating & Air,Cardinal Plumbing Heating & Air,ORG,0.5,0.0,de,2
 Ministerium für Frauenförderung und Kinderschutz,Ministerium für Frauenförderung und Kinderschutz,ORG,0.35,0.0,de,2
 Aceh,Aceh,ORG,-0.5,0.0,de,2
 Ministerium für Meeresangelegenheiten und Fischerei,Ministerium für Meeresangelegenheiten und Fischerei,ORG,0.0,0.0,de,2
+Cardinal Plumbing Heating & Air,Cardinal Plumbing Heating & Air,ORG,0.5,0.0,de,2
 LOS GALLARDOS,LOS GALLARDOS,ORG,-0.35,0.0,de,2
 Deutsche Wetterdienst von Fahrten,Deutsche Wetterdienst von Fahrten,ORG,0.0,0.0,de,2
 American Coastal Insurance,American Coastal Insurance,ORG,-0.35,0.0,de,2
@@ -2158,8 +2158,8 @@ INEC,INEC,ORG,-0.07500000000000001,0.0,de,2
 Bridgerton“-Star,Bridgerton“-Star,ORG,0.5,0.0,de,2
 KI-Slop,KI-Slop,ORG,0.35,0.0,de,2
 Griechischen Nationalen Meteorologischen Dienstes,Griechischen Nationalen Meteorologischen Dienstes,ORG,0.35,0.0,de,2
-Katholiken,Katholiken,ORG,-0.15000000000000002,0.0,de,2
 Silber-Tsunami,Silber-Tsunami,ORG,0.0,0.0,de,2
+Katholiken,Katholiken,ORG,-0.15000000000000002,0.0,de,2
 RSPCA,RSPCA,ORG,0.0,0.0,de,2
 College Football Playoffs,College Football Playoffs,ORG,0.5,0.0,de,2
 Dollhouse Bloodshed-Code,Dollhouse Bloodshed-Code,ORG,0.0,0.0,de,2
@@ -2243,7 +2243,7 @@ Met Office,Met Office,ORG,-0.35,0.0,de,2
 Urgewald,Urgewald,ORG,0.0,0.0,de,2
 Westland,Westland,ORG,0.7,0.0,de,2
 NEA,NEA,ORG,-0.07500000000000001,0.0,de,2
-Flo…,Flo…,ORG,0.0,0.0,de,2
+Versicherungsbranche,Versicherungsbranche,ORG,0.0,0.0,de,2
 SEO-Poisoning,SEO-Poisoning,ORG,0.0,0.0,de,2
 istBBC,istBBC,ORG,-0.35,0.0,de,2
 PAGASA,PAGASA,ORG,-0.35,0.0,de,2
@@ -2261,8 +2261,8 @@ Cyberangriffe,Cyberangriffe,ORG,-0.15000000000000002,0.0,de,2
 Partei des ehemaligen nepalesischen Rappers,Partei des ehemaligen nepalesischen Rappers,ORG,0.0,0.0,de,2
 BC Hydro,BC Hydro,ORG,0.0,0.0,de,2
 Ivy League,Ivy League,ORG,0.0,0.0,de,2
-Versicherungsbranche,Versicherungsbranche,ORG,0.0,0.0,de,2
 KI-Ausbau,KI-Ausbau,ORG,0.425,0.0,de,2
+Flo…,Flo…,ORG,0.0,0.0,de,2
 Ski-Dominators,Ski-Dominators,ORG,0.0,0.0,de,2
 Alpin-Auftakt,Alpin-Auftakt,ORG,0.0,0.0,de,2
 Korn,Korn,ORG,0.5,0.0,de,2
@@ -2432,10 +2432,10 @@ PBKS,PBKS,ORG,0.425,0.0,de,2
 Yale School of the Environment,Yale School of the Environment,ORG,1.0,0.0,de,2
 Indiana American Water,Indiana American Water,ORG,0.35,0.0,de,2
 USAP-Nachrichten,USAP-Nachrichten,ORG,0.35,0.0,de,2
+Fu…,Fu…,ORG,0.0,0.0,de,2
 Sat.1,Sat.1,ORG,-0.35,0.0,de,2
 Watts Water Technologies,Watts Water Technologies,ORG,0.0,0.0,de,2
 Sports Edition,Sports Edition,ORG,0.35,0.0,de,2
-Fu…,Fu…,ORG,0.0,0.0,de,2
 Sentinel-1D,Sentinel-1D,ORG,0.5,0.0,de,2
 DREO,DREO,ORG,0.35,0.0,de,2
 Outset Medical,Outset Medical,ORG,0.0,0.0,de,2
@@ -2445,9 +2445,9 @@ Blutbank,Blutbank,ORG,0.35,0.0,de,2
 SurvivalBlog,SurvivalBlog,ORG,0.0,0.0,de,2
 Lady Kings,Lady Kings,ORG,0.0,0.0,de,2
 Kansas City Royals,Kansas City Royals,ORG,0.5,0.0,de,2
-Bürgermeisterkandidaten,Bürgermeisterkandidaten,ORG,0.0,0.0,de,2
 Garmin,Garmin,ORG,0.35,0.0,de,2
 VXTRF,VXTRF,ORG,0.0,0.0,de,2
+Bürgermeisterkandidaten,Bürgermeisterkandidaten,ORG,0.0,0.0,de,2
 TAMPA,TAMPA,ORG,0.0,0.0,de,2
 Bronstein,Bronstein,ORG,0.0,0.0,de,2
 Rise Against,Rise Against,ORG,-0.7,0.0,de,2
@@ -2491,10 +2491,10 @@ Alkaline,Alkaline,ORG,-0.7,0.0,de,2
 BMV,BMV,ORG,0.0,0.0,de,2
 Hongkong,Hongkong,ORG,0.35,0.0,de,2
 National Academy of Sciences,National Academy of Sciences,ORG,0.425,0.5,de,2
-APAC,APAC,ORG,0.35,0.0,de,2
-SPD-Ministerinnen,SPD-Ministerinnen,ORG,0.0,0.0,de,2
-Wall-Street-Analysten,Wall-Street-Analysten,ORG,1.0,0.0,de,2
 cv,cv,ORG,0.0,0.0,de,2
+APAC,APAC,ORG,0.35,0.0,de,2
+Wall-Street-Analysten,Wall-Street-Analysten,ORG,1.0,0.0,de,2
+SPD-Ministerinnen,SPD-Ministerinnen,ORG,0.0,0.0,de,2
 WABE,WABE,ORG,0.0,0.0,de,2
 Kirby Corporation,Kirby Corporation,ORG,0.35,0.0,de,2
 [Blue Topic,[Blue Topic,ORG,-0.07500000000000001,0.0,de,2
@@ -2565,10 +2565,10 @@ KI-Panopticon,KI-Panopticon,ORG,-1.0,0.0,de,2
 BYD,BYD,ORG,0.5,0.0,de,2
 Royal Meteorological Society,Royal Meteorological Society,ORG,0.85,0.0,de,2
 Lumentum,Lumentum,ORG,0.7,0.0,de,2
+Hessen +++ Mann,Hessen +++ Mann,ORG,0.0,0.0,de,2
 KI-Aktien,KI-Aktien,ORG,0.0,0.0,de,2
 Corning,Corning,ORG,0.7,0.0,de,2
 Rachio,Rachio,ORG,0.5,0.0,de,2
-Hessen +++ Mann,Hessen +++ Mann,ORG,0.0,0.0,de,2
 Montreal,Montreal,ORG,0.0,0.0,de,2
 AFC Toronto,AFC Toronto,ORG,0.5,0.0,de,2
 Boeing,Boeing,ORG,0.0,0.0,de,2
@@ -2619,8 +2619,8 @@ RFK Jr.,RFK Jr.,ORG,0.0,0.0,de,2
 KFC,KFC,ORG,-0.5,0.0,de,2
 ProPublica,ProPublica,ORG,-0.425,0.0,de,2
 KI-Ausgaben,KI-Ausgaben,ORG,0.85,0.0,de,2
-AG-Rennen,AG-Rennen,ORG,0.11666666666666665,0.0,de,2
 Umweltministerium am Donnerstag,Umweltministerium am Donnerstag,ORG,0.0,0.0,de,2
+AG-Rennen,AG-Rennen,ORG,0.11666666666666665,0.0,de,2
 SDF,SDF,ORG,-0.5,0.0,de,2
 PDT,PDT,ORG,0.0,0.0,de,2
 UFL Power Rankings,UFL Power Rankings,ORG,0.5,0.0,de,2
@@ -2632,21 +2632,21 @@ Fujifilm,Fujifilm,ORG,-0.5,0.0,de,2
 DLS-Methode,DLS-Methode,ORG,0.35,0.0,de,2
 PG&E,PG&E,ORG,0.0,0.0,de,2
 nepalesische Armee,nepalesische Armee,ORG,0.7,0.0,de,2
-E…,E…,ORG,0.5,0.0,de,2
+SEO,SEO,ORG,0.25,0.0,de,2
 Wadagni,Wadagni,ORG,0.0,0.0,de,2
 spp,spp,ORG,0.0,0.0,de,2
 Six Flags America,Six Flags America,ORG,0.0,0.0,de,2
 Universität von Hawaii,Universität von Hawaii,ORG,0.0,0.0,de,2
 Tunesien,Tunesien,ORG,0.0,0.0,de,2
-SEO,SEO,ORG,0.25,0.0,de,2
+E…,E…,ORG,0.5,0.0,de,2
 MetService,MetService,ORG,0.0,0.0,de,2
 Hidden Hills,Hidden Hills,ORG,0.0,0.0,de,2
 Kran +++ Wasserpest,Kran +++ Wasserpest,ORG,0.0,0.0,de,2
 Real Betis,Real Betis,ORG,0.6666666666666667,0.0,de,2
 Bürgerinitiative,Bürgerinitiative,ORG,-0.7,0.0,de,2
 NFTs,NFTs,ORG,0.35,0.0,de,2
-B…,B…,ORG,0.0,0.0,de,2
 Baumprogramm für Berlin,Baumprogramm für Berlin,ORG,-0.7,0.0,de,2
+Donut Lab,Donut Lab,ORG,-0.5,0.5,de,2
 b…,b…,ORG,0.0,0.0,de,2
 GPAA,GPAA,ORG,0.5,0.0,de,2
 Spices Board,Spices Board,ORG,0.0,0.0,de,2
@@ -2657,8 +2657,8 @@ CFR HALO,CFR HALO,ORG,0.0,0.0,de,2
 US-Ölblockade,US-Ölblockade,ORG,-1.0,0.0,de,2
 Panjab-Universität,Panjab-Universität,ORG,0.0,0.0,de,2
 Beetle TDI,Beetle TDI,ORG,0.0,0.0,de,2
-VRA,VRA,ORG,0.0,0.0,de,2
 Iowa,Iowa,ORG,0.7749999999999999,0.0,de,2
+VRA,VRA,ORG,0.0,0.0,de,2
 MSG,MSG,ORG,0.0,0.0,de,2
 ausAP,ausAP,ORG,0.0,0.0,de,2
 Clooneys,Clooneys,ORG,-0.35,0.0,de,2
@@ -2679,11 +2679,11 @@ NDTV,NDTV,ORG,-0.5,0.0,de,2
 Bewohner …,Bewohner …,ORG,0.0,0.0,de,2
 Jammu & Kashmir,Jammu & Kashmir,ORG,0.0,0.0,de,2
 Jüdischen Museum +++ Reihenweise,Jüdischen Museum +++ Reihenweise,ORG,0.0,0.0,de,2
-Optimus Group,Optimus Group,ORG,0.0,0.0,de,2
 ZEITPLAN,ZEITPLAN,ORG,-0.07500000000000001,0.0,de,2
+Optimus Group,Optimus Group,ORG,0.0,0.0,de,2
 Wintersports,Wintersports,ORG,0.0,0.0,de,2
-Consumer Watchdog,Consumer Watchdog,ORG,0.0,0.0,de,2
 KI-Apps,KI-Apps,ORG,-0.5,0.0,de,2
+Consumer Watchdog,Consumer Watchdog,ORG,0.0,0.0,de,2
 Kabel,Kabel,ORG,0.0,0.0,de,2
 ROG Xbox Ally,ROG Xbox Ally,ORG,0.5,0.0,de,2
 EU-Katastrophenschutzmechanismus,EU-Katastrophenschutzmechanismus,ORG,0.35,0.0,de,2
@@ -2734,52 +2734,53 @@ Punjab,Punjab,ORG,-0.5,0.0,de,2
 Indoor Football League,Indoor Football League,ORG,0.0,0.0,de,2
 Churchill Resources Inc,Churchill Resources Inc,ORG,0.0,0.0,de,2
 Nationalmannschaft,Nationalmannschaft,ORG,-0.35,0.0,de,2
-Donut Lab,Donut Lab,ORG,-0.5,0.5,de,2
+B…,B…,ORG,0.0,0.0,de,2
 +++ Mann,+++ Mann,ORG,-0.16666666666666666,0.0,de,2
 MAID,MAID,ORG,0.0,0.0,de,2
 Johnson Controls,Johnson Controls,ORG,0.0,0.0,de,2
+Saint Scarred,Saint Scarred,ORG,0.0,0.0,de,2
 UN…,UN…,ORG,-0.35,0.0,de,2
 He…,He…,ORG,-0.16666666666666666,0.0,de,2
 Kalshi,Kalshi,ORG,0.0,0.0,de,2
 Siemens,Siemens,ORG,0.0,0.0,de,2
-European-Mediterranean Seismological Center,European-Mediterranean Seismological Center,ORG,0.0,0.0,de,2
 Neues Landesamt,Neues Landesamt,ORG,0.7,0.0,de,2
+European-Mediterranean Seismological Center,European-Mediterranean Seismological Center,ORG,0.0,0.0,de,2
 Trump State Farm,Trump State Farm,ORG,0.0,0.0,de,2
 Po…,Po…,ORG,-0.5,0.5,de,2
 Lung Health Foundation,Lung Health Foundation,ORG,-0.35,0.0,de,2
-ExfilSquad,ExfilSquad,ORG,-0.575,0.0,de,2
+SylvanSport,SylvanSport,ORG,0.35,0.0,de,2
 BRÜSSEL,BRÜSSEL,ORG,0.0,0.0,de,2
 Royal Marine,Royal Marine,ORG,-0.85,0.0,de,2
-Koalitionspartner Union,Koalitionspartner Union,ORG,0.0,0.0,de,2
+ExfilSquad,ExfilSquad,ORG,-0.575,0.0,de,2
 Con…,Con…,ORG,0.0,0.0,de,2
+Koalitionspartner Union,Koalitionspartner Union,ORG,0.0,0.0,de,2
 TRACKING,TRACKING,ORG,0.0,0.0,de,2
 KWWL,KWWL,ORG,0.0,0.0,de,2
 Kentucky Derby,Kentucky Derby,ORG,0.0,0.0,de,2
-US-Haushalte,US-Haushalte,ORG,0.0,0.0,de,2
 Brunswick Corporation,Brunswick Corporation,ORG,0.35,0.0,de,2
 Native Serving Healthcare,Native Serving Healthcare,ORG,0.0,0.0,de,2
 NAIS,NAIS,ORG,0.0,0.0,de,2
-Mais,Mais,ORG,0.425,0.0,de,2
 Zölle +++,Zölle +++,ORG,0.0,0.0,de,2
 Rote Sonne,Rote Sonne,ORG,-0.5,0.0,de,2
-Guardians-Reds,Guardians-Reds,ORG,0.0,0.0,de,2
-Saint Scarred,Saint Scarred,ORG,0.0,0.0,de,2
+US-Haushalte,US-Haushalte,ORG,0.0,0.0,de,2
 California Tiny House,California Tiny House,ORG,0.35,0.0,de,2
 VERBREITUNG,VERBREITUNG,ORG,0.0,0.0,de,2
-deutschen Regierung,deutschen Regierung,ORG,0.0,0.0,de,2
+Polymarket,Polymarket,ORG,0.0,0.0,de,2
+GARDENA,GARDENA,ORG,0.27499999999999997,0.0,de,2
 Celtics,Celtics,ORG,0.425,0.0,de,2
 US-Tournee,US-Tournee,ORG,0.0,0.0,de,2
 National Science Foundation,National Science Foundation,ORG,-0.35,0.5,de,2
+Mais,Mais,ORG,0.425,0.0,de,2
 Organ Pipes,Organ Pipes,ORG,0.0,0.0,de,2
-Odessa +++,Odessa +++,ORG,-0.5,0.0,de,2
 Bundeshauptstadtterritoriums,Bundeshauptstadtterritoriums,ORG,0.0,0.0,de,2
+Odessa +++,Odessa +++,ORG,-0.5,0.0,de,2
 Freien und neutrale PET-Schwellenwerte,Freien und neutrale PET-Schwellenwerte,ORG,0.0,0.0,de,2
 National Disaster Control Center,National Disaster Control Center,ORG,0.0,0.5,de,2
 NDCC,NDCC,ORG,0.0,0.5,de,2
 Spiritbox,Spiritbox,ORG,0.0,0.0,de,2
-GARDENA,GARDENA,ORG,0.27499999999999997,0.0,de,2
+deutschen Regierung,deutschen Regierung,ORG,0.0,0.0,de,2
+SOUTHCOM,SOUTHCOM,ORG,0.35,0.0,de,2
 Fr…,Fr…,ORG,0.0,0.0,de,2
-Polymarket,Polymarket,ORG,0.0,0.0,de,2
 Live Nation,Live Nation,ORG,0.0,0.0,de,2
 Milwaukee Journal Sentinel,Milwaukee Journal Sentinel,ORG,0.0,0.0,de,2
 US-Landwirte,US-Landwirte,ORG,0.16666666666666666,0.0,de,2
@@ -2790,13 +2791,12 @@ Caribbean Tourism Organization,Caribbean Tourism Organization,ORG,-0.35,0.0,de,2
 Aqua10 Ultra Roller,Aqua10 Ultra Roller,ORG,0.0,0.0,de,2
 MILLOY,MILLOY,ORG,0.0,0.0,de,2
 Barsaman Pun,Barsaman Pun,ORG,-0.35,0.0,de,2
-SOUTHCOM,SOUTHCOM,ORG,0.35,0.0,de,2
-Ungarns,Ungarns,ORG,-0.5,0.0,de,2
+Guardians-Reds,Guardians-Reds,ORG,0.0,0.0,de,2
 STEVE,STEVE,ORG,0.0,0.0,de,2
 Alpine Club of Pakistan,Alpine Club of Pakistan,ORG,-0.5,0.0,de,2
 WHCD,WHCD,ORG,-0.07500000000000001,0.0,de,2
-Nets,Nets,ORG,-0.5,0.0,de,2
 AMZN WEB-DL,AMZN WEB-DL,ORG,-0.5,0.0,de,2
+Ltd,Ltd,ORG,0.0,0.0,de,2
 Zu…,Zu…,ORG,0.0,0.0,de,2
 Ministers für Notfallvorsorge,Ministers für Notfallvorsorge,ORG,0.0,0.0,de,2
 WAVY,WAVY,ORG,0.0,0.0,de,2
@@ -2807,30 +2807,30 @@ L’Rain,L’Rain,ORG,0.0,0.0,de,2
 Cheerful Music,Cheerful Music,ORG,0.35,0.0,de,2
 Nationale Wetterdienst in,Nationale Wetterdienst in,ORG,-0.7,0.0,de,2
 US-Außengebiete,US-Außengebiete,ORG,0.0,0.0,de,2
-BOGOTÁ,BOGOTÁ,ORG,-0.5,0.0,de,2
-Ashes to Films,Ashes to Films,ORG,0.0,0.0,de,2
 Absa Bank,Absa Bank,ORG,0.0,0.0,de,2
+Ashes to Films,Ashes to Films,ORG,0.0,0.0,de,2
+BOGOTÁ,BOGOTÁ,ORG,-0.5,0.0,de,2
 Pisa,Pisa,ORG,0.0,0.0,de,2
 Motors,Motors,ORG,0.0,0.0,de,2
 Advanced Drainage Systems,Advanced Drainage Systems,ORG,0.0,0.0,de,2
-ENERQUALITY,ENERQUALITY,ORG,0.5,0.0,de,2
 Air France,Air France,ORG,-0.5,0.0,de,2
-R…,R…,ORG,0.0,0.0,de,2
+ENERQUALITY,ENERQUALITY,ORG,0.5,0.0,de,2
 WMS,WMS,ORG,0.0,0.0,de,2
+R…,R…,ORG,0.0,0.0,de,2
 US-Hurrikane,US-Hurrikane,ORG,-0.16666666666666666,0.0,de,2
 Boston,Boston,ORG,-0.35,0.0,de,2
 Inc…,Inc…,ORG,0.0,0.0,de,2
 Newsmax,Newsmax,ORG,0.0,0.0,de,2
 Bürgergeldreform,Bürgergeldreform,ORG,0.0,0.0,de,2
-Ltd,Ltd,ORG,0.0,0.0,de,2
+Nets,Nets,ORG,-0.5,0.0,de,2
 Frankfurter Buchmesse,Frankfurter Buchmesse,ORG,0.0,0.5,de,2
 Earth Fire Alliance,Earth Fire Alliance,ORG,0.35,0.0,de,2
+Ungarns,Ungarns,ORG,-0.5,0.0,de,2
 MCU,MCU,ORG,1.0,0.0,de,2
 UPSC Prelims Exam,UPSC Prelims Exam,ORG,0.7,0.0,de,2
 Alaska State Troopers,Alaska State Troopers,ORG,-0.35,0.0,de,2
 Hausbesitzern,Hausbesitzern,ORG,-0.35,0.0,de,2
 Woodside Energy,Woodside Energy,ORG,-0.425,0.0,de,2
-NELFUND,NELFUND,ORG,0.0,0.5,de,2
 Zentral-Ohio,Zentral-Ohio,ORG,0.0,0.0,de,2
 Starfleet Academy,Starfleet Academy,ORG,0.35,0.0,de,2
 Deutschland-Liveblog,Deutschland-Liveblog,ORG,0.0,0.0,de,2
@@ -2838,37 +2838,37 @@ Spielräume des europäischen Stromnetzes,Spielräume des europäischen Stromnet
 GNOG,GNOG,ORG,0.07500000000000001,0.0,de,2
 EZB,EZB,ORG,0.0,0.0,de,2
 Espresso,Espresso,ORG,0.35,0.0,de,2
-Columbus Day Parade,Columbus Day Parade,ORG,0.0,0.0,de,2
-SylvanSport,SylvanSport,ORG,0.35,0.0,de,2
+NELFUND,NELFUND,ORG,0.0,0.5,de,2
 Android,Android,ORG,0.0,0.0,de,2
-Media Take Out,Media Take Out,ORG,0.0,0.0,de,1
-Ghana Institution of Engineers,Ghana Institution of Engineers,ORG,0.0,0.0,de,1
-Kangaroo Island Dunnarts,Kangaroo Island Dunnarts,ORG,-1.0,0.0,de,1
-LIRR,LIRR,ORG,0.0,0.0,de,1
-Frankfurts,Frankfurts,ORG,0.0,0.0,de,1
-Jewar,Jewar,ORG,0.0,0.0,de,1
-AAA-Projekt,AAA-Projekt,ORG,0.7,0.0,de,1
-Hessen +++ Einbrecher,Hessen +++ Einbrecher,ORG,-0.175,0.0,de,1
-Soccer Aid-Trainings,Soccer Aid-Trainings,ORG,-0.7,0.0,de,1
-Pink or Blue Gender Team Inc,Pink or Blue Gender Team Inc,ORG,0.0,0.0,de,1
-OTSUCHI,OTSUCHI,ORG,0.0,0.0,de,1
-China Eastern Airlines,China Eastern Airlines,ORG,1.0,0.0,de,1
-Heatmap News Rauch,Heatmap News Rauch,ORG,0.0,0.0,de,1
-American Fireworks,American Fireworks,ORG,0.0,0.0,de,1
-PPK,PPK,ORG,0.0,0.0,de,1
-RBI,RBI,ORG,0.0,0.0,de,1
-NFL Hall of Famer,NFL Hall of Famer,ORG,0.0,0.0,de,1
+Columbus Day Parade,Columbus Day Parade,ORG,0.0,0.0,de,2
 Google.org-Stipendium,Google.org-Stipendium,ORG,0.6999999999999998,0.0,de,1
+Ghana Institution of Engineers,Ghana Institution of Engineers,ORG,0.0,0.0,de,1
+Frankfurts,Frankfurts,ORG,0.0,0.0,de,1
+Kangaroo Island Dunnarts,Kangaroo Island Dunnarts,ORG,-1.0,0.0,de,1
+Felssturz,Felssturz,ORG,0.0,0.0,de,1
+LIRR,LIRR,ORG,0.0,0.0,de,1
+Soccer Aid-Trainings,Soccer Aid-Trainings,ORG,-0.7,0.0,de,1
+AAA-Projekt,AAA-Projekt,ORG,0.7,0.0,de,1
+Jewar,Jewar,ORG,0.0,0.0,de,1
+Heatmap News Rauch,Heatmap News Rauch,ORG,0.0,0.0,de,1
+Pink or Blue Gender Team Inc,Pink or Blue Gender Team Inc,ORG,0.0,0.0,de,1
+Media Take Out,Media Take Out,ORG,0.0,0.0,de,1
+OTSUCHI,OTSUCHI,ORG,0.0,0.0,de,1
+American Fireworks,American Fireworks,ORG,0.0,0.0,de,1
+RBI,RBI,ORG,0.0,0.0,de,1
+PPK,PPK,ORG,0.0,0.0,de,1
+NFL Hall of Famer,NFL Hall of Famer,ORG,0.0,0.0,de,1
+China Eastern Airlines,China Eastern Airlines,ORG,1.0,0.0,de,1
 AMGEN,AMGEN,ORG,0.0,0.0,de,1
 Ocean Observatories Initiative,Ocean Observatories Initiative,ORG,0.0,0.0,de,1
-Felssturz,Felssturz,ORG,0.0,0.0,de,1
+Hessen +++ Einbrecher,Hessen +++ Einbrecher,ORG,-0.175,0.0,de,1
 GOOD DESIGN®-Auszeichnung,GOOD DESIGN®-Auszeichnung,ORG,0.5,0.0,de,1
 Bibber-Keule,Bibber-Keule,ORG,0.0,0.0,de,1
 Florida International University,Florida International University,ORG,0.0,0.0,de,1
 Landwirtschaftsministerium der Union,Landwirtschaftsministerium der Union,ORG,0.0,0.0,de,1
 IgG4-RD,IgG4-RD,ORG,0.7,0.0,de,1
-GPS,GPS,ORG,-0.10000000000000002,0.0,de,1
 Bauern-Produzenten-Organisationen,Bauern-Produzenten-Organisationen,ORG,0.0,0.0,de,1
+GPS,GPS,ORG,-0.10000000000000002,0.0,de,1
 Luftraumsicherheit Rumäniens,Luftraumsicherheit Rumäniens,ORG,0.0,0.0,de,1
 US-Fluss,US-Fluss,ORG,0.0,0.0,de,1
 Bewohner Südgeorgiens,Bewohner Südgeorgiens,ORG,-0.7,0.0,de,1
@@ -2876,7 +2876,7 @@ Großraum Montreal,Großraum Montreal,ORG,0.0,0.0,de,1
 Innnings,Innnings,ORG,0.0,0.0,de,1
 FIFA-Domain,FIFA-Domain,ORG,0.7,0.0,de,1
 UPLIZNA®,UPLIZNA®,ORG,0.7,0.0,de,1
-TAVNEOS,TAVNEOS,ORG,0.85,0.0,de,1
+Cardinals Carson Beck,Cardinals Carson Beck,ORG,0.0,0.0,de,1
 Methana,Methana,ORG,1.0,0.0,de,1
 SNP,SNP,ORG,0.0,0.0,de,1
 JP Nadda,JP Nadda,ORG,0.0,0.0,de,1
@@ -2890,7 +2890,7 @@ Petersburger Klimadialog,Petersburger Klimadialog,ORG,0.0,0.0,de,1
 HHD,HHD,ORG,0.0,0.0,de,1
 Active-Assist-Plus-Paket,Active-Assist-Plus-Paket,ORG,0.0,0.0,de,1
 Dehydrierung …,Dehydrierung …,ORG,0.0,0.0,de,1
-Avalanche Front Office,Avalanche Front Office,ORG,0.0,0.0,de,1
+TAVNEOS,TAVNEOS,ORG,0.85,0.0,de,1
 DC Comics Premier-Reihe,DC Comics Premier-Reihe,ORG,0.0,0.0,de,1
 DC Comics Core-Serie,DC Comics Core-Serie,ORG,1.0,0.0,de,1
 FDP-Kandidatur,FDP-Kandidatur,ORG,-1.0,0.0,de,1
@@ -2906,33 +2906,33 @@ sich]“Gesamten,sich]“Gesamten,ORG,-0.7,0.0,de,1
 LEO MCKINSTRY,LEO MCKINSTRY,ORG,0.0,0.0,de,1
 Houston Health Department,Houston Health Department,ORG,0.0,0.0,de,1
 Käserollen,Käserollen,ORG,0.0,0.0,de,1
-"Athen-Mazedonischen Nachrichtenagentur
-","Athen-Mazedonischen Nachrichtenagentur
-",ORG,1.0,0.0,de,1
-Ministerium für Umweltschutz,Ministerium für Umweltschutz,ORG,-0.7,0.0,de,1
+Avalanche Front Office,Avalanche Front Office,ORG,0.0,0.0,de,1
 WALB,WALB,ORG,-0.7,0.0,de,1
-Eskalation,Eskalation,ORG,0.0,0.0,de,1
 Earth Energy Unbalance,Earth Energy Unbalance,ORG,0.0,0.0,de,1
+Eskalation,Eskalation,ORG,0.0,0.0,de,1
 IGI,IGI,ORG,0.0,0.0,de,1
-Blue Micromoon,Blue Micromoon,ORG,0.0,0.0,de,1
 HOME…,HOME…,ORG,0.0,0.0,de,1
+Blue Micromoon,Blue Micromoon,ORG,0.0,0.0,de,1
+Ministerium für Umweltschutz,Ministerium für Umweltschutz,ORG,-0.7,0.0,de,1
 Westbank,Westbank,ORG,0.0,0.0,de,1
 Endlich Freitag!,Endlich Freitag!,ORG,1.0,0.0,de,1
 WALB News,WALB News,ORG,-0.7,0.0,de,1
 Carson Beck,Carson Beck,ORG,0.0,0.0,de,1
-Cardinals Carson Beck,Cardinals Carson Beck,ORG,0.0,0.0,de,1
+"Athen-Mazedonischen Nachrichtenagentur
+","Athen-Mazedonischen Nachrichtenagentur
+",ORG,1.0,0.0,de,1
 Texas Department of State Health Services,Texas Department of State Health Services,ORG,0.15000000000000002,0.0,de,1
 Chinas Bytedance-KI,Chinas Bytedance-KI,ORG,0.0,0.0,de,1
 Nukleonen,Nukleonen,ORG,-1.0,0.0,de,1
-Federal News Network,Federal News Network,ORG,0.0,0.0,de,1
+CTE-Forschung,CTE-Forschung,ORG,0.0,0.0,de,1
 Cooligans,Cooligans,ORG,0.7,0.0,de,1
 senegalesische Fußballnationalmannschaft,senegalesische Fußballnationalmannschaft,ORG,0.7,0.0,de,1
 China Wildlife Conservation Association,China Wildlife Conservation Association,ORG,0.0,0.0,de,1
 CTE,CTE,ORG,0.7,0.0,de,1
 Reward the Scars,Reward the Scars,ORG,0.0,0.0,de,1
-IT-Helpdesk,IT-Helpdesk,ORG,0.0,0.0,de,1
 NCAA Regionals,NCAA Regionals,ORG,0.0,0.0,de,1
-CTE-Forschung,CTE-Forschung,ORG,0.0,0.0,de,1
+IT-Helpdesk,IT-Helpdesk,ORG,0.0,0.0,de,1
+Federal News Network,Federal News Network,ORG,0.0,0.0,de,1
 Cal Fire,Cal Fire,ORG,0.0,0.0,de,1
 IT-Berater,IT-Berater,ORG,0.0,0.0,de,1
 LOLt …,LOLt …,ORG,-1.0,0.0,de,1
@@ -2949,16 +2949,16 @@ Sky Sport,Sky Sport,ORG,0.0,0.0,de,1
 Zoo Atlanta,Zoo Atlanta,ORG,0.0,0.0,de,1
 Connecticut,Connecticut,ORG,0.0,0.0,de,1
 Toyota Motor,Toyota Motor,ORG,0.0,0.0,de,1
-"Schneckentempo
-","Schneckentempo
-",ORG,0.0,0.0,de,1
+Or…,Or…,ORG,0.0,0.0,de,1
 HARTFORD,HARTFORD,ORG,0.0,0.0,de,1
 Avalanche Offseason NHL Free Agency,Avalanche Offseason NHL Free Agency,ORG,0.0,0.0,de,1
 Free Agents,Free Agents,ORG,0.2333333333333333,0.0,de,1
 Soest,Soest,ORG,0.7,0.0,de,1
 Freeport,Freeport,ORG,0.0,0.0,de,1
+"Schneckentempo
+","Schneckentempo
+",ORG,0.0,0.0,de,1
 Wonderful Town,Wonderful Town,ORG,0.0,0.0,de,1
-Or…,Or…,ORG,0.0,0.0,de,1
 WM-Gastgeber,WM-Gastgeber,ORG,0.0,0.0,de,1
 Noah Donohoes Rucksack,Noah Donohoes Rucksack,ORG,0.0,0.0,de,1
 UN-Wettergremium,UN-Wettergremium,ORG,1.0,0.0,de,1
@@ -2988,9 +2988,9 @@ Zweirädern,Zweirädern,ORG,0.0,0.0,de,1
 existed.maketecheasier.com,existed.maketecheasier.com,ORG,0.5,0.0,de,1
 KI-Bereich,KI-Bereich,ORG,0.0,0.0,de,1
 Universal-Kollektion,Universal-Kollektion,ORG,1.0,0.0,de,1
-ERDENWOCHE,ERDENWOCHE,ORG,0.0,0.0,de,1
-U.S.A.,U.S.A.,ORG,0.0,0.0,de,1
 WELT,WELT,ORG,0.0,0.0,de,1
+U.S.A.,U.S.A.,ORG,0.0,0.0,de,1
+ERDENWOCHE,ERDENWOCHE,ORG,0.0,0.0,de,1
 The American Scholar,The American Scholar,ORG,0.0,0.0,de,1
 Gibberella-Ährenfäule,Gibberella-Ährenfäule,ORG,0.0,0.0,de,1
 Karen Bass,Karen Bass,ORG,1.0,0.0,de,1
@@ -3008,8 +3008,8 @@ Xbox!,Xbox!,ORG,-1.0,0.0,de,1
 NHL-Finals,NHL-Finals,ORG,0.5666666666666667,0.0,de,1
 CXMT,CXMT,ORG,0.0,0.0,de,1
 Ersten,Ersten,ORG,1.0,0.0,de,1
-Stra…,Stra…,ORG,0.0,0.0,de,1
 DFB-Abflug!,DFB-Abflug!,ORG,0.0,0.0,de,1
+Stra…,Stra…,ORG,0.0,0.0,de,1
 Geese Fall Tour,Geese Fall Tour,ORG,0.0,0.0,de,1
 Mordor Intelligence,Mordor Intelligence,ORG,0.0,0.0,de,1
 Antibeschlag-Additive …,Antibeschlag-Additive …,ORG,0.0,0.0,de,1
@@ -3096,10 +3096,10 @@ Florida Power & Light Company,Florida Power & Light Company,ORG,0.0,0.0,de,1
 INL,INL,ORG,-0.7,0.0,de,1
 Procter & Gamble,Procter & Gamble,ORG,0.0,0.0,de,1
 US-Berufungsgericht,US-Berufungsgericht,ORG,0.0,0.0,de,1
-Diamantina-Zone,Diamantina-Zone,ORG,0.0,0.0,de,1
-Wiederherstellungsarbeiten,Wiederherstellungsarbeiten,ORG,0.0,0.0,de,1
-MSO Volcano Blue,MSO Volcano Blue,ORG,0.7,0.0,de,1
 NBA-Playoffs,NBA-Playoffs,ORG,0.0,0.0,de,1
+Wiederherstellungsarbeiten,Wiederherstellungsarbeiten,ORG,0.0,0.0,de,1
+Diamantina-Zone,Diamantina-Zone,ORG,0.0,0.0,de,1
+MSO Volcano Blue,MSO Volcano Blue,ORG,0.7,0.0,de,1
 McLaren Denver,McLaren Denver,ORG,-0.7,0.0,de,1
 McLaren Artura,McLaren Artura,ORG,0.0,0.0,de,1
 Mound,Mound,ORG,0.0,0.0,de,1
@@ -3112,14 +3112,14 @@ KI-Talente,KI-Talente,ORG,0.0,0.0,de,1
 WestenThe Weather Channel,WestenThe Weather Channel,ORG,0.7,0.0,de,1
 KI-Sturms,KI-Sturms,ORG,0.7,0.0,de,1
 Jachthafens,Jachthafens,ORG,0.0,0.0,de,1
-Unwetter-Warnung zur WM-Eröffnung,Unwetter-Warnung zur WM-Eröffnung,ORG,0.0,0.0,de,1
 bringenThe New York Times,bringenThe New York Times,ORG,0.7,0.0,de,1
-Jurassic World,Jurassic World,ORG,0.0,0.0,de,1
+Unwetter-Warnung zur WM-Eröffnung,Unwetter-Warnung zur WM-Eröffnung,ORG,0.0,0.0,de,1
 HOS-Regularien,HOS-Regularien,ORG,0.0,0.0,de,1
-Transformers,Transformers,ORG,0.0,0.0,de,1
+Jurassic World,Jurassic World,ORG,0.0,0.0,de,1
 Prime Inc,Prime Inc,ORG,0.0,0.0,de,1
-Kong,Kong,ORG,0.0,0.0,de,1
+Transformers,Transformers,ORG,0.0,0.0,de,1
 ATRI,ATRI,ORG,0.0,0.0,de,1
+Kong,Kong,ORG,0.0,0.0,de,1
 NRW-Landesregierung,NRW-Landesregierung,ORG,0.0,0.0,de,1
 Berkeley Earth,Berkeley Earth,ORG,0.0,0.0,de,1
 Unerwartetem…,Unerwartetem…,ORG,0.0,0.0,de,1
@@ -3380,7 +3380,7 @@ Michigan Democratic Women's Caucus Legacy Luncheon,Michigan Democratic Women's C
 Germany,Germany,ORG,0.0,0.0,de,1
 National Action Network,National Action Network,ORG,0.0,0.0,de,1
 Blue Water,Blue Water,ORG,-1.0,0.0,de,1
-Southern Bastards“-Hulu-Pilot,Southern Bastards“-Hulu-Pilot,ORG,1.0,0.0,de,1
+Neues Papier,Neues Papier,ORG,0.0,0.0,de,1
 Chirags,Chirags,ORG,0.0,0.0,de,1
 Bothelford,Bothelford,ORG,0.0,0.0,de,1
 Hardware-Dürre!,Hardware-Dürre!,ORG,0.0,0.0,de,1
@@ -3411,7 +3411,7 @@ Ministerium für Feuerwehr und Rettungsdienste,Ministerium für Feuerwehr und Re
 Hamburger Nabu,Hamburger Nabu,ORG,1.0,0.0,de,1
 The Pradeeps of Pittsburgh,The Pradeeps of Pittsburgh,ORG,0.0,0.0,de,1
 EO,EO,ORG,0.0,0.0,de,1
-Neues Papier,Neues Papier,ORG,0.0,0.0,de,1
+Southern Bastards“-Hulu-Pilot,Southern Bastards“-Hulu-Pilot,ORG,1.0,0.0,de,1
 Production Director,Production Director,ORG,0.7,0.0,de,1
 Pt,Pt,ORG,0.0,0.0,de,1
 Geheimer Vulkan,Geheimer Vulkan,ORG,0.0,0.0,de,1
@@ -3776,12 +3776,12 @@ KI-Wetter,KI-Wetter,ORG,0.0,0.0,de,1
 Deutsche Bank Jeffrey Epstein,Deutsche Bank Jeffrey Epstein,ORG,0.0,0.0,de,1
 JMA-Links,JMA-Links,ORG,0.0,0.0,de,1
 A7 +++ Jungbulle,A7 +++ Jungbulle,ORG,-1.0,0.0,de,1
-estnischen Streitkräfte,estnischen Streitkräfte,ORG,0.0,0.0,de,1
+unterhaltsamem,unterhaltsamem,ORG,0.0,0.0,de,1
 Outd…,Outd…,ORG,0.7,0.0,de,1
 Krankenkasse Barmer,Krankenkasse Barmer,ORG,0.0,0.0,de,1
 Verstopfte Klimaanlage…,Verstopfte Klimaanlage…,ORG,0.0,0.0,de,1
-THE CITY,THE CITY,ORG,0.0,0.0,de,1
 Vegas Golden,Vegas Golden,ORG,0.0,0.0,de,1
+THE CITY,THE CITY,ORG,0.0,0.0,de,1
 US-Stadtwaldes,US-Stadtwaldes,ORG,0.0,0.0,de,1
 MD,MD,ORG,0.35,0.0,de,1
 PREISVERRINGERUNG,PREISVERRINGERUNG,ORG,0.0,0.0,de,1
@@ -3789,7 +3789,7 @@ PREISVERRINGERUNG,PREISVERRINGERUNG,ORG,0.0,0.0,de,1
 AUVA,AUVA,ORG,0.0,0.0,de,1
 Energiegenossenschaft +++ Schüsse,Energiegenossenschaft +++ Schüsse,ORG,-1.0,0.0,de,1
 Lean Pockets,Lean Pockets,ORG,0.0,0.0,de,1
-unterhaltsamem,unterhaltsamem,ORG,0.0,0.0,de,1
+estnischen Streitkräfte,estnischen Streitkräfte,ORG,0.0,0.0,de,1
 Spielfeldbericht DC,Spielfeldbericht DC,ORG,0.0,0.0,de,1
 DIBRUGARH,DIBRUGARH,ORG,0.0,0.0,de,1
 ch …,ch …,ORG,0.0,0.0,de,1
@@ -3800,8 +3800,8 @@ RR Pitch Weather Report,RR Pitch Weather Report,ORG,0.0,0.0,de,1
 IPL,IPL,ORG,0.0,0.0,de,1
 Deep Space!,Deep Space!,ORG,0.0,0.0,de,1
 PALASH THHAKUR,PALASH THHAKUR,ORG,0.0,0.0,de,1
-Surrey,Surrey,ORG,0.0,0.0,de,1
 RR,RR,ORG,0.0,0.0,de,1
+Surrey,Surrey,ORG,0.0,0.0,de,1
 BC/Territories of the Coast Salish,BC/Territories of the Coast Salish,ORG,0.0,0.0,de,1
 TMC-Mitarbeiter,TMC-Mitarbeiter,ORG,0.0,0.0,de,1
 Nyah Floodplain Restoration Project,Nyah Floodplain Restoration Project,ORG,-1.0,0.0,de,1
@@ -4320,10 +4320,10 @@ LSU-Softballteams,LSU-Softballteams,ORG,0.0,0.0,de,1
 Survivors And It Rules,Survivors And It Rules,ORG,0.0,0.0,de,1
 Death Stranding,Death Stranding,ORG,0.0,0.0,de,1
 Top-Down-Roguelike-Survival-Spiel,Top-Down-Roguelike-Survival-Spiel,ORG,0.0,0.0,de,1
-TECA Heat Action Wave-Programms,TECA Heat Action Wave-Programms,ORG,0.0,0.0,de,1
-Old Fort,Old Fort,ORG,-0.7,0.0,de,1
 Rally …,Rally …,ORG,0.0,0.0,de,1
+TECA Heat Action Wave-Programms,TECA Heat Action Wave-Programms,ORG,0.0,0.0,de,1
 Lime Light,Lime Light,ORG,0.0,0.0,de,1
+Old Fort,Old Fort,ORG,-0.7,0.0,de,1
 Presidents' Trophy-Gewinner Colorado Avalanche,Presidents' Trophy-Gewinner Colorado Avalanche,ORG,0.10000000000000002,0.0,de,1
 West Finals,West Finals,ORG,0.0,0.0,de,1
 KI-Erkennungsnetzwerk,KI-Erkennungsnetzwerk,ORG,-0.7,0.0,de,1
@@ -4412,8 +4412,8 @@ Storm Éowyn,Storm Éowyn,ORG,1.0,0.0,de,1
 Waldbrand-Überlebensdramas,Waldbrand-Überlebensdramas,ORG,0.7,0.0,de,1
 Yorkshire-Pilot,Yorkshire-Pilot,ORG,0.0,0.0,de,1
 Branchen-Dreadnoughts,Branchen-Dreadnoughts,ORG,1.0,0.0,de,1
-Marcin Undak,Marcin Undak,ORG,1.0,0.0,de,1
 Scientology-Speedruns,Scientology-Speedruns,ORG,0.0,0.0,de,1
+Marcin Undak,Marcin Undak,ORG,1.0,0.0,de,1
 Opel,Opel,ORG,0.0,0.0,de,1
 Square Up for Love,Square Up for Love,ORG,1.0,0.0,de,1
 Elektroautos für Europa,Elektroautos für Europa,ORG,0.0,0.0,de,1
@@ -4540,9 +4540,9 @@ Weltorganisation für Meteorologie am Mittwoch,Weltorganisation für Meteorologi
 US-Oligarchen,US-Oligarchen,ORG,-0.7,0.0,de,1
 Problemen fü…,Problemen fü…,ORG,0.7,0.0,de,1
 Bombax-Decke…,Bombax-Decke…,ORG,0.0,0.0,de,1
-MCD stadtweite Kühlmaßnahmen,MCD stadtweite Kühlmaßnahmen,ORG,0.7,0.0,de,1
 Kommoden-Stylings,Kommoden-Stylings,ORG,0.0,0.0,de,1
 National Green Tribunal,National Green Tribunal,ORG,0.0,0.0,de,1
+MCD stadtweite Kühlmaßnahmen,MCD stadtweite Kühlmaßnahmen,ORG,0.7,0.0,de,1
 NHAI NGT,NHAI NGT,ORG,0.0,0.0,de,1
 Hochwasserschützer,Hochwasserschützer,ORG,0.0,0.0,de,1
 Georgia National Guard,Georgia National Guard,ORG,0.7,0.0,de,1
@@ -4885,9 +4885,9 @@ Yatsushiro-Meer,Yatsushiro-Meer,ORG,0.0,0.0,de,1
 Waldbrand,Waldbrand,ORG,0.0,0.0,de,1
 Kartoffel-Ernte,Kartoffel-Ernte,ORG,0.7,0.0,de,1
 C Kol,C Kol,ORG,0.0,0.0,de,1
+Hurrikan-Hilfe,Hurrikan-Hilfe,ORG,0.0,0.0,de,1
 HUD,HUD,ORG,-1.0,0.0,de,1
 Virgin Islands Housing Finance Authority,Virgin Islands Housing Finance Authority,ORG,-1.0,0.0,de,1
-Hurrikan-Hilfe,Hurrikan-Hilfe,ORG,0.0,0.0,de,1
 Multimissions-Luftsystems Blizzard,Multimissions-Luftsystems Blizzard,ORG,0.7,0.0,de,1
 Lo…,Lo…,ORG,0.0,0.0,de,1
 Air Force One,Air Force One,ORG,-0.7,0.0,de,1
@@ -5100,9 +5100,9 @@ Melsungen +++ Geldautomat,Melsungen +++ Geldautomat,ORG,0.0,0.0,de,1
 Frankfurt +++ Liveblog,Frankfurt +++ Liveblog,ORG,0.0,0.0,de,1
 wirdABC…,wirdABC…,ORG,0.6999999999999998,0.0,de,1
 Ascendant Fox,Ascendant Fox,ORG,0.0,0.0,de,1
-SDRS,SDRS,ORG,0.0,0.0,de,1
-Carrington Event,Carrington Event,ORG,0.0,0.0,de,1
 Chinesischen Akademie der Wissenschaften,Chinesischen Akademie der Wissenschaften,ORG,0.0,0.0,de,1
+Carrington Event,Carrington Event,ORG,0.0,0.0,de,1
+SDRS,SDRS,ORG,0.0,0.0,de,1
 AfDB,AfDB,ORG,0.0,0.0,de,1
 Afrikanischen Entwicklungsbank,Afrikanischen Entwicklungsbank,ORG,0.0,0.0,de,1
 EU-Katastrophenschutz,EU-Katastrophenschutz,ORG,-1.0,0.0,de,1
@@ -5192,8 +5192,8 @@ AfD-Mann los,AfD-Mann los,ORG,0.0,0.0,de,1
 Golden State Warriors,Golden State Warriors,ORG,-1.0,0.0,de,1
 Hilfs- und Rettungseinsätze …,Hilfs- und Rettungseinsätze …,ORG,0.0,0.0,de,1
 Wissenschaft der Zuschreibung,Wissenschaft der Zuschreibung,ORG,0.0,0.0,de,1
-Kocuria Oceani,Kocuria Oceani,ORG,0.0,0.0,de,1
 tr…,tr…,ORG,0.0,0.0,de,1
+Kocuria Oceani,Kocuria Oceani,ORG,0.0,0.0,de,1
 EU Verstärkung,EU Verstärkung,ORG,-1.0,0.0,de,1
 National Transportation Safety Board,National Transportation Safety Board,ORG,0.7,0.0,de,1
 N/Arott…,N/Arott…,ORG,0.0,0.0,de,1
@@ -6590,7 +6590,7 @@ MAPS,MAPS,ORG,0.0,0.0,de,1
 Hapag-Lloyd,Hapag-Lloyd,ORG,1.0,0.0,de,1
 NEMP,NEMP,ORG,0.0,0.0,de,1
 Fundación Proyecto Maniapure,Fundación Proyecto Maniapure,ORG,0.0,0.0,de,1
-WM-Partys,WM-Partys,ORG,0.0,0.0,de,1
+Associa Cares,Associa Cares,ORG,0.0,0.0,de,1
 Ex-Radprofi,Ex-Radprofi,ORG,-1.0,0.0,de,1
 G.O.D.,G.O.D.,ORG,0.0,0.0,de,1
 And The Broken Ribs02,And The Broken Ribs02,ORG,0.0,0.0,de,1
@@ -6625,8 +6625,8 @@ Miamis WM-Viertelfinale,Miamis WM-Viertelfinale,ORG,-1.0,0.0,de,1
 Carrington …,Carrington …,ORG,0.0,0.0,de,1
 WM-Hitze,WM-Hitze,ORG,0.0,0.0,de,1
 Miami Schweiß,Miami Schweiß,ORG,0.0,0.0,de,1
-Bear Stone Festival,Bear Stone Festival,ORG,0.0,0.0,de,1
 FBS,FBS,ORG,0.0,0.0,de,1
+Bear Stone Festival,Bear Stone Festival,ORG,0.0,0.0,de,1
 KI-Inhalten,KI-Inhalten,ORG,1.0,0.0,de,1
 BROOKLYN,BROOKLYN,ORG,0.0,0.0,de,1
 Cooling & Drain Cleaning,Cooling & Drain Cleaning,ORG,0.0,0.0,de,1
@@ -6635,7 +6635,7 @@ Memorial University of Newfoundland,Memorial University of Newfoundland,ORG,0.0,
 JALESWOR,JALESWOR,ORG,0.0,0.0,de,1
 Abgeordnetenhaus-Wahl,Abgeordnetenhaus-Wahl,ORG,0.0,0.0,de,1
 SZ-Redaktion,SZ-Redaktion,ORG,0.0,0.0,de,1
-Associa Cares,Associa Cares,ORG,0.0,0.0,de,1
+WM-Partys,WM-Partys,ORG,0.0,0.0,de,1
 Tigers-Neuling Valencia,Tigers-Neuling Valencia,ORG,0.7,0.0,de,1
 Städtische SP,Städtische SP,ORG,-0.7,0.0,de,1
 Permanentmagnete,Permanentmagnete,ORG,0.7,0.0,de,1
@@ -7909,8 +7909,8 @@ Insu…,Insu…,ORG,0.0,0.0,de,1
 Anthem,Anthem,ORG,-1.0,0.0,de,1
 Prime Healthcare,Prime Healthcare,ORG,0.0,0.0,de,1
 Glatteis + Deutscher Wetterdienst,Glatteis + Deutscher Wetterdienst,ORG,-1.0,0.0,de,1
-Schulen ++ Warnung,Schulen ++ Warnung,ORG,0.0,0.0,de,1
 Schulen ++ Minus 28 Grad,Schulen ++ Minus 28 Grad,ORG,0.0,0.0,de,1
+Schulen ++ Warnung,Schulen ++ Warnung,ORG,0.0,0.0,de,1
 Glatteis +++ Schnee,Glatteis +++ Schnee,ORG,0.0,0.0,de,1
 Werder Bremen +++ Bahn,Werder Bremen +++ Bahn,ORG,0.0,0.0,de,1
 US-Kongressausschusses,US-Kongressausschusses,ORG,0.0,0.0,de,1
@@ -7985,10 +7985,10 @@ SIX,SIX,ORG,0.0,0.0,de,1
 Sturmtief Ellie,Sturmtief Ellie,ORG,0.0,0.0,de,1
 Allschwil,Allschwil,ORG,0.0,0.0,de,1
 CA-Leistung,CA-Leistung,ORG,0.0,0.0,de,1
-kortikomotorischen Systems,kortikomotorischen Systems,ORG,0.0,0.0,de,1
+RNA ausgelöstes,RNA ausgelöstes,ORG,0.0,0.0,de,1
 SS Edmund Fitzgerald,SS Edmund Fitzgerald,ORG,0.0,0.0,de,1
 SS Edmund Fitzge…,SS Edmund Fitzge…,ORG,0.0,0.0,de,1
-RNA ausgelöstes,RNA ausgelöstes,ORG,0.0,0.0,de,1
+kortikomotorischen Systems,kortikomotorischen Systems,ORG,0.0,0.0,de,1
 HelloNation Zeit,HelloNation Zeit,ORG,0.7,0.0,de,1
 New York Islanders,New York Islanders,ORG,-1.0,0.0,de,1
 SPORT,SPORT,ORG,-0.7,0.0,de,1
@@ -8349,10 +8349,10 @@ China Burma India Theatre,China Burma India Theatre,ORG,0.0,0.0,de,1
 Wallabies,Wallabies,ORG,0.0,0.0,de,1
 ETFs,ETFs,ORG,0.0,0.0,de,1
 Saporischschja +++,Saporischschja +++,ORG,0.0,0.0,de,1
-Patriot-Luftabwehr,Patriot-Luftabwehr,ORG,0.0,0.0,de,1
+Belgorod +++,Belgorod +++,ORG,0.0,0.0,de,1
 Ukraine-Krieg +++,Ukraine-Krieg +++,ORG,0.0,0.0,de,1
 Grenzfluss +++,Grenzfluss +++,ORG,0.0,0.0,de,1
-Belgorod +++,Belgorod +++,ORG,0.0,0.0,de,1
+Patriot-Luftabwehr,Patriot-Luftabwehr,ORG,0.0,0.0,de,1
 CM Punk,CM Punk,ORG,0.0,0.0,de,1
 Auughh Mann!,Auughh Mann!,ORG,0.0,0.0,de,1
 Silberjod,Silberjod,ORG,0.0,0.0,de,1
@@ -8423,8 +8423,8 @@ Atomtest-Moratorium,Atomtest-Moratorium,ORG,0.0,0.0,de,1
 Liste …,Liste …,ORG,0.0,0.0,de,1
 Junge …,Junge …,ORG,0.0,0.0,de,1
 Israelische NGO,Israelische NGO,ORG,0.0,0.0,de,1
-UNOCHA,UNOCHA,ORG,0.0,0.0,de,1
 Couch,Couch,ORG,-1.0,0.0,de,1
+UNOCHA,UNOCHA,ORG,0.0,0.0,de,1
 F-16-Flotte,F-16-Flotte,ORG,0.0,0.0,de,1
 Chemie- und Stahlmanager,Chemie- und Stahlmanager,ORG,-1.0,0.0,de,1
 US-Embargos,US-Embargos,ORG,1.0,0.0,de,1
@@ -8535,9 +8535,9 @@ Minister für Umwelt und Klimawandel,Minister für Umwelt und Klimawandel,ORG,0.
 Sturm!,Sturm!,ORG,1.0,0.0,de,1
 JD Vance,JD Vance,ORG,0.0,0.0,de,1
 Aftab Pureval,Aftab Pureval,ORG,0.0,0.0,de,1
-Autors Leberzirrhose,Autors Leberzirrhose,ORG,-0.7,0.0,de,1
 RNN-basierten,RNN-basierten,ORG,-1.0,0.0,de,1
 Diözese Münster/Domkapitular Gustav Albers,Diözese Münster/Domkapitular Gustav Albers,ORG,1.0,0.0,de,1
+Autors Leberzirrhose,Autors Leberzirrhose,ORG,-0.7,0.0,de,1
 Watts Water,Watts Water,ORG,0.0,0.0,de,1
 BaT-Auktion,BaT-Auktion,ORG,0.0,0.0,de,1
 BaT-Mitglied ennisk1,BaT-Mitglied ennisk1,ORG,0.15000000000000002,0.0,de,1
@@ -8610,7 +8610,7 @@ IAG,IAG,ORG,-0.7,0.0,de,1
 NEWSWIRE-DIENSTE,NEWSWIRE-DIENSTE,ORG,0.0,0.0,de,1
 TUI-Vorstandschef,TUI-Vorstandschef,ORG,0.7,0.0,de,1
 Königsberg-Hollenstein Skilifte GmbH,Königsberg-Hollenstein Skilifte GmbH,ORG,0.0,0.0,de,1
-Federal Emergency Management Assistance,Federal Emergency Management Assistance,ORG,-0.7,0.0,de,1
+IC-SNc-Kreislauf…,IC-SNc-Kreislauf…,ORG,0.7,0.0,de,1
 Anoikis-bezogenen Prognosemodells für…,Anoikis-bezogenen Prognosemodells für…,ORG,0.0,0.0,de,1
 Sonderlust Studios,Sonderlust Studios,ORG,0.0,0.0,de,1
 Gone Home,Gone Home,ORG,0.0,0.0,de,1
@@ -8631,7 +8631,7 @@ Jobsuche,Jobsuche,ORG,-0.7,0.0,de,1
 BBC Fa,BBC Fa,ORG,0.0,0.0,de,1
 EU-Umweltminister,EU-Umweltminister,ORG,0.0,0.0,de,1
 Gesellschaft im Allgemeinen,Gesellschaft im Allgemeinen,ORG,-1.0,0.0,de,1
-IC-SNc-Kreislauf…,IC-SNc-Kreislauf…,ORG,0.7,0.0,de,1
+Federal Emergency Management Assistance,Federal Emergency Management Assistance,ORG,-0.7,0.0,de,1
 sh…,sh…,ORG,0.0,0.0,de,1
 WME,WME,ORG,-1.0,0.0,de,1
 Filmfestspiele von Venedig,Filmfestspiele von Venedig,ORG,0.0,0.0,de,1
@@ -8648,23 +8648,23 @@ Lettland,Lettland,ORG,0.0,0.0,de,1
 TV-Sender,TV-Sender,ORG,0.0,0.0,de,1
 AEMET!,AEMET!,ORG,0.0,0.0,de,1
 KLANG,KLANG,ORG,0.0,0.0,de,1
-zumind…,zumind…,ORG,0.0,0.0,de,1
+TNT/TruTV/HBO Wetter,TNT/TruTV/HBO Wetter,ORG,0.0,0.0,de,1
+Welt,Welt,ORG,0.0,0.0,de,1
 Conferenze of the Partie…,Conferenze of the Partie…,ORG,0.0,0.0,de,1
 Beyond Meat-Aktie,Beyond Meat-Aktie,ORG,0.0,0.0,de,1
 Beyond Meat,Beyond Meat,ORG,0.0,0.0,de,1
 WELLINGTON/SYDNEY,WELLINGTON/SYDNEY,ORG,0.0,0.0,de,1
 Berlins Jugend,Berlins Jugend,ORG,0.0,0.0,de,1
-Katastrophenhilfe,Katastrophenhilfe,ORG,0.0,0.0,de,1
 Watchdog-Bericht,Watchdog-Bericht,ORG,0.0,0.0,de,1
 Winterausfällen …,Winterausfällen …,ORG,0.7,0.0,de,1
+Katastrophenhilfe,Katastrophenhilfe,ORG,0.0,0.0,de,1
 Barista-Qualität,Barista-Qualität,ORG,0.7,0.0,de,1
 The Chemical Engineer,The Chemical Engineer,ORG,0.0,0.0,de,1
 UC Riverside,UC Riverside,ORG,-1.0,0.0,de,1
 FuturLab,FuturLab,ORG,0.0,0.0,de,1
 Colorado Avalanche-Stars Nathan MacKinnon,Colorado Avalanche-Stars Nathan MacKinnon,ORG,0.0,0.0,de,1
 US-Spiel,US-Spiel,ORG,-0.7,0.0,de,1
-TNT/TruTV/HBO Wetter,TNT/TruTV/HBO Wetter,ORG,0.0,0.0,de,1
-Welt,Welt,ORG,0.0,0.0,de,1
+zumind…,zumind…,ORG,0.0,0.0,de,1
 Waldbrunn-Hausen +++ Liveblog,Waldbrunn-Hausen +++ Liveblog,ORG,-0.3333333333333333,0.0,de,1
 Sportico,Sportico,ORG,0.0,0.0,de,1
 Havering Council,Havering Council,ORG,0.0,0.0,de,1
@@ -8748,10 +8748,10 @@ Bronx Burners,Bronx Burners,ORG,0.0,0.0,de,1
 HOT,HOT,ORG,0.0,0.0,de,1
 Sowjets,Sowjets,ORG,0.0,0.0,de,1
 Paritätische Gesamtverband,Paritätische Gesamtverband,ORG,0.0,0.0,de,1
-Lung Foundation,Lung Foundation,ORG,-0.15000000000000002,0.0,de,1
-’s Project-Initiative,’s Project-Initiative,ORG,-0.15000000000000002,0.0,de,1
 Alaska National Guard,Alaska National Guard,ORG,0.0,0.0,de,1
 The Canadian Press,The Canadian Press,ORG,0.0,0.0,de,1
+Lung Foundation,Lung Foundation,ORG,-0.15000000000000002,0.0,de,1
+’s Project-Initiative,’s Project-Initiative,ORG,-0.15000000000000002,0.0,de,1
 Discovery,Discovery,ORG,-1.0,0.0,de,1
 CO2-Werte,CO2-Werte,ORG,0.0,0.0,de,1
 Western Michigan University,Western Michigan University,ORG,0.0,0.0,de,1
@@ -9265,9 +9265,9 @@ Milwaukee,Milwaukee,ORG,0.0,0.0,de,1
 Allstate Insurance Company of Canada,Allstate Insurance Company of Canada,ORG,0.0,0.0,de,1
 Feuerwehrleute…,Feuerwehrleute…,ORG,0.0,0.0,de,1
 Wasser…,Wasser…,ORG,0.0,0.0,de,1
-Rammbockoper…,Rammbockoper…,ORG,-0.7,0.0,de,1
-DF-Version,DF-Version,ORG,0.0,0.0,de,1
 Viking,Viking,ORG,-1.0,0.0,de,1
+DF-Version,DF-Version,ORG,0.0,0.0,de,1
+Rammbockoper…,Rammbockoper…,ORG,-0.7,0.0,de,1
 Kontrollen für Fentanyl-Vorläufer,Kontrollen für Fentanyl-Vorläufer,ORG,-0.7,0.0,de,1
 GLP…,GLP…,ORG,0.0,0.0,de,1
 ISABELA,ISABELA,ORG,-1.0,0.0,de,1
@@ -9307,7 +9307,7 @@ Valsa Mali,Valsa Mali,ORG,0.0,0.0,de,1
 Kansas State Football,Kansas State Football,ORG,0.0,0.0,de,1
 Jungenmeisterschaft,Jungenmeisterschaft,ORG,1.0,0.0,de,1
 Montreal Roses,Montreal Roses,ORG,1.0,0.0,de,1
-Tennessee Secondary Schools Athletic Association State Cross Country Championships,Tennessee Secondary Schools Athletic Association State Cross Country Championships,ORG,1.0,0.0,de,1
+Loudon Redskins,Loudon Redskins,ORG,0.85,0.0,de,1
 Polizei …,Polizei …,ORG,0.0,0.0,de,1
 Charts,Charts,ORG,0.0,0.0,de,1
 YSPH,YSPH,ORG,0.0,0.0,de,1
@@ -9389,8 +9389,8 @@ Zentrum des Wirbelsturms,Zentrum des Wirbelsturms,ORG,0.0,0.0,de,1
 CBC Toronto,CBC Toronto,ORG,0.0,0.0,de,1
 Kormedi.com,Kormedi.com,ORG,0.0,0.0,de,1
 Brandes,Brandes,ORG,0.7,0.0,de,1
-SVP-Nationalrat,SVP-Nationalrat,ORG,0.0,0.0,de,1
 Mountain Studios,Mountain Studios,ORG,0.0,0.0,de,1
+SVP-Nationalrat,SVP-Nationalrat,ORG,0.0,0.0,de,1
 Uferdeich-Kompromiss,Uferdeich-Kompromiss,ORG,-1.0,0.0,de,1
 WRC-Rallye,WRC-Rallye,ORG,0.0,0.0,de,1
 Gutscheincodes NNNITA09232,Gutscheincodes NNNITA09232,ORG,0.0,0.0,de,1
@@ -9401,7 +9401,7 @@ National Legal Services Day,National Legal Services Day,ORG,0.0,0.0,de,1
 Staats- und Regierungschefs,Staats- und Regierungschefs,ORG,0.0,0.0,de,1
 Kristen Moreland,Kristen Moreland,ORG,-0.7,0.0,de,1
 aufgehobenCBS News Japans Nordostküste,aufgehobenCBS News Japans Nordostküste,ORG,0.7,0.0,de,1
-Loudon Redskins,Loudon Redskins,ORG,0.85,0.0,de,1
+Tennessee Secondary Schools Athletic Association State Cross Country Championships,Tennessee Secondary Schools Athletic Association State Cross Country Championships,ORG,1.0,0.0,de,1
 B2G1,B2G1,ORG,0.7,0.0,de,1
 Verkehrsclubs Österreich,Verkehrsclubs Österreich,ORG,-1.0,0.0,de,1
 Fisch ahoi!,Fisch ahoi!,ORG,0.0,0.0,de,1
@@ -9417,9 +9417,9 @@ CRH plc,CRH plc,ORG,1.0,0.0,de,1
 CRH,CRH,ORG,1.0,0.0,de,1
 Briefes,Briefes,ORG,0.0,0.0,de,1
 McGregors Anwaltsteam,McGregors Anwaltsteam,ORG,1.0,0.0,de,1
-Ceratitis capitata,Ceratitis capitata,ORG,0.0,0.0,de,1
-SIT,SIT,ORG,0.0,0.0,de,1
 National Health and Nutrition Examination Survey,National Health and Nutrition Examination Survey,ORG,0.0,0.0,de,1
+NHANES,NHANES,ORG,0.0,0.0,de,1
+MASLD,MASLD,ORG,0.0,0.0,de,1
 MAX Power Mining Corp,MAX Power Mining Corp,ORG,0.0,0.0,de,1
 NEOM,NEOM,ORG,-1.0,0.0,de,1
 Nimble Vision,Nimble Vision,ORG,0.0,0.0,de,1
@@ -9439,9 +9439,9 @@ Syngenta Crop Protection…,Syngenta Crop Protection…,ORG,0.0,0.0,de,1
 Reichtums,Reichtums,ORG,0.0,0.0,de,1
 Barnard College,Barnard College,ORG,0.0,0.0,de,1
 Internationalen Paralympischen Komitees,Internationalen Paralympischen Komitees,ORG,0.0,0.0,de,1
-NHANES,NHANES,ORG,0.0,0.0,de,1
-MASLD,MASLD,ORG,0.0,0.0,de,1
 Fibroblasten,Fibroblasten,ORG,0.0,0.0,de,1
+Ceratitis capitata,Ceratitis capitata,ORG,0.0,0.0,de,1
+SIT,SIT,ORG,0.0,0.0,de,1
 Koraput,Koraput,ORG,0.0,0.0,de,1
 Namo Bharat,Namo Bharat,ORG,0.0,0.0,de,1
 Gleisflächen,Gleisflächen,ORG,0.0,0.0,de,1
@@ -9846,8 +9846,8 @@ Pro Day,Pro Day,ORG,0.0,0.0,de,1
 Partei nepalesischer,Partei nepalesischer,ORG,0.0,0.0,de,1
 Me & U,Me & U,ORG,0.0,0.0,de,1
 Playing Dead07,Playing Dead07,ORG,0.0,0.0,de,1
-Leerlaufzubeh…,Leerlaufzubeh…,ORG,0.0,0.0,de,1
 Glucocerebrosidase-vermittelte Ceramid-Remodellierung,Glucocerebrosidase-vermittelte Ceramid-Remodellierung,ORG,0.7,0.0,de,1
+Leerlaufzubeh…,Leerlaufzubeh…,ORG,0.0,0.0,de,1
 New York Times-Wahl,New York Times-Wahl,ORG,0.0,0.0,de,1
 Bundes-CDU,Bundes-CDU,ORG,1.0,0.0,de,1
 verfolgenBBC,verfolgenBBC,ORG,0.0,0.0,de,1
@@ -10396,8 +10396,8 @@ Short-Term Energy Outlook,Short-Term Energy Outlook,ORG,0.0,0.0,de,1
 Amandeep Sidhu,Amandeep Sidhu,ORG,0.0,0.0,de,1
 Tax Day-Sturm,Tax Day-Sturm,ORG,-1.0,0.0,de,1
 Herr…,Herr…,ORG,0.0,0.0,de,1
-Ktmchi,Ktmchi,ORG,0.0,0.0,de,1
 Idols Of Ash,Idols Of Ash,ORG,1.0,0.0,de,1
+Ktmchi,Ktmchi,ORG,0.0,0.0,de,1
 Wildfire Action Accelerator Pledge,Wildfire Action Accelerator Pledge,ORG,0.0,0.0,de,1
 Valkyries GM,Valkyries GM,ORG,-1.0,0.0,de,1
 Printr,Printr,ORG,0.0,0.0,de,1
@@ -10838,9 +10838,9 @@ https://punchng.com/final-round-of-myanmar-vote-set-to-seal-junta-allys-victory/
 ‍Mo…,‍Mo…,ORG,0.0,0.0,de,1
 Terrormiliz IS,Terrormiliz IS,ORG,0.0,0.0,de,1
 India Me…,India Me…,ORG,0.0,0.0,de,1
+Gesundheits- und Sozialministerium,Gesundheits- und Sozialministerium,ORG,0.0,0.0,de,1
 Marjory Wildcraft,Marjory Wildcraft,ORG,0.0,0.0,de,1
 Zaytuna Farm,Zaytuna Farm,ORG,0.0,0.0,de,1
-Gesundheits- und Sozialministerium,Gesundheits- und Sozialministerium,ORG,0.0,0.0,de,1
 Kanadas Waldbrand-Paradoxon,Kanadas Waldbrand-Paradoxon,ORG,0.0,0.0,de,1
 Leeds United Women,Leeds United Women,ORG,0.0,0.0,de,1
 Leeds United Women’s FA WNL Division One North,Leeds United Women’s FA WNL Division One North,ORG,0.0,0.0,de,1
@@ -11431,10 +11431,10 @@ FPÖ-ÖVP…,FPÖ-ÖVP…,ORG,0.0,0.0,de,1
 Roads & Kingdoms,Roads & Kingdoms,ORG,0.0,0.0,de,1
 ÖPNV,ÖPNV,ORG,-1.0,0.0,de,1
 Sandstorm Edition,Sandstorm Edition,ORG,0.0,0.0,de,1
-FABLE-Rechners,FABLE-Rechners,ORG,0.7,0.0,de,1
 Big Air,Big Air,ORG,0.0,0.0,de,1
 Drohnen,Drohnen,ORG,0.0,0.0,de,1
 KI-Wiederholungen,KI-Wiederholungen,ORG,0.0,0.0,de,1
+FABLE-Rechners,FABLE-Rechners,ORG,0.7,0.0,de,1
 japanische Armee,japanische Armee,ORG,0.0,0.0,de,1
 JNN,JNN,ORG,0.0,0.0,de,1
 Universität Trient,Universität Trient,ORG,0.7,0.0,de,1
@@ -11612,7 +11612,7 @@ Nanoscale,Nanoscale,ORG,-0.7,0.0,de,1
 Silikat-Isotopenheterogenität der Erde,Silikat-Isotopenheterogenität der Erde,ORG,1.0,0.0,de,1
 Nationalist Party,Nationalist Party,ORG,0.7,0.0,de,1
 che…,che…,ORG,0.0,0.0,de,1
-European Green Deal,European Green Deal,ORG,0.0,0.0,de,1
+Biota,Biota,ORG,0.7,0.0,de,1
 Bad Bunnys Superbowl-Hausparty,Bad Bunnys Superbowl-Hausparty,ORG,0.0,0.0,de,1
 Society,Society,ORG,-0.15000000000000002,0.0,de,1
 UEA,UEA,ORG,0.0,0.0,de,1
@@ -11621,13 +11621,13 @@ Ministerium für Wälder und Umwelt,Ministerium für Wälder und Umwelt,ORG,0.0,
 Nationalistischen Partei Bangladeschs,Nationalistischen Partei Bangladeschs,ORG,-1.0,0.0,de,1
 Cholera-Fällen,Cholera-Fällen,ORG,-0.7,0.0,de,1
 Rain,Rain,ORG,0.0,0.0,de,1
-GTD,GTD,ORG,0.7,0.0,de,1
+European Green Deal,European Green Deal,ORG,0.0,0.0,de,1
 Aquädukt „Ain Braq“,Aquädukt „Ain Braq“,ORG,0.0,0.0,de,1
 New York Times News Wrap,New York Times News Wrap,ORG,-0.7,0.0,de,1
 Partei vereidigtPBS,Partei vereidigtPBS,ORG,0.0,0.0,de,1
 Incoming Bangla…,Incoming Bangla…,ORG,0.0,0.0,de,1
 US-Generalstaatsanwältin,US-Generalstaatsanwältin,ORG,-0.85,0.0,de,1
-Biota,Biota,ORG,0.7,0.0,de,1
+GTD,GTD,ORG,0.7,0.0,de,1
 GIFT Citys Generalschlüssel,GIFT Citys Generalschlüssel,ORG,0.0,0.0,de,1
 Repräsentantenhaus am Mittwoch,Repräsentantenhaus am Mittwoch,ORG,-1.0,0.0,de,1
 Vintage-Hauses,Vintage-Hauses,ORG,0.7,0.0,de,1
@@ -11947,11 +11947,11 @@ Hawks,Hawks,ORG,0.0,0.0,de,1
 MEMO,MEMO,ORG,-1.0,0.0,de,1
 Sierra Club & Partners-Kundgebung,Sierra Club & Partners-Kundgebung,ORG,-1.0,0.0,de,1
 Sierra Club,Sierra Club,ORG,0.0,0.0,de,1
+FAA-bedingter Flughafenverzögerungen,FAA-bedingter Flughafenverzögerungen,ORG,0.0,0.0,de,1
+Centrali…,Centrali…,ORG,0.0,0.0,de,1
 faç…,faç…,ORG,0.0,0.0,de,1
 Dehydrierung,Dehydrierung,ORG,0.0,0.0,de,1
 UV-Blendung,UV-Blendung,ORG,0.0,0.0,de,1
-FAA-bedingter Flughafenverzögerungen,FAA-bedingter Flughafenverzögerungen,ORG,0.0,0.0,de,1
-Centrali…,Centrali…,ORG,0.0,0.0,de,1
 Sassi,Sassi,ORG,0.0,0.0,de,1
 Pendler Geduld,Pendler Geduld,ORG,0.0,0.0,de,1
 JOHOR BARU,JOHOR BARU,ORG,0.0,0.0,de,1
